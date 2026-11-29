@@ -1,0 +1,14 @@
+--name seed1_clean --model runs/seed1/model_final.zip
+--name seed2_clean --model runs/seed2/model_final.zip
+--name seed3_clean --model runs/seed3/model_final.zip
+--name ref_random --policy random
+--name ref_hold --policy hold
+--name seed1_noise_low --model runs/seed1/model_final.zip --noise 0.01 0.01 0.05
+--name seed2_noise_low --model runs/seed2/model_final.zip --noise 0.01 0.01 0.05
+--name seed3_noise_low --model runs/seed3/model_final.zip --noise 0.01 0.01 0.05
+--name seed1_noise_med --model runs/seed1/model_final.zip --noise 0.02 0.02 0.10
+--name seed2_noise_med --model runs/seed2/model_final.zip --noise 0.02 0.02 0.10
+--name seed3_noise_med --model runs/seed3/model_final.zip --noise 0.02 0.02 0.10
+--name seed1_noise_high --model runs/seed1/model_final.zip --noise 0.05 0.05 0.20
+--name seed2_noise_high --model runs/seed2/model_final.zip --noise 0.05 0.05 0.20
+--name seed3_noise_high --model runs/seed3/model_final.zip --noise 0.05 0.05 0.20

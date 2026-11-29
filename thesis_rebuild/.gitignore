@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+runs/*/checkpoints/
+runs/*/model_end_of_stage*.zip
+evals/screenshots_*/
+*.pkl
+!runs/seed*/model_final.zip

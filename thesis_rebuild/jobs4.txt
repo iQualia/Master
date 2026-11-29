@@ -1,0 +1,11 @@
+target_size.py --model runs/seed1/model_final.zip --name seed1 --episodes 100
+target_size.py --model runs/seed2/model_final.zip --name seed2 --episodes 100
+evaluate.py --name seed1_ckpt900k --model runs/seed1/checkpoints/sac_900000_steps.zip --episodes 100
+evaluate.py --name seed2_ckpt900k --model runs/seed2/checkpoints/sac_900000_steps.zip --episodes 100
+evaluate.py --name seed1_ckpt1050k --model runs/seed1/checkpoints/sac_1050000_steps.zip --episodes 100
+evaluate.py --name seed2_ckpt1050k --model runs/seed2/checkpoints/sac_1050000_steps.zip --episodes 100
+evaluate.py --name seed1_ckpt1200k --model runs/seed1/checkpoints/sac_1200000_steps.zip --episodes 100
+evaluate.py --name seed2_ckpt1200k --model runs/seed2/checkpoints/sac_1200000_steps.zip --episodes 100
+evaluate.py --name seed1_ckpt1290k --model runs/seed1/checkpoints/sac_1290000_steps.zip --episodes 100
+evaluate.py --name seed2_ckpt1290k --model runs/seed2/checkpoints/sac_1290000_steps.zip --episodes 100
+screenshots.py --model runs/seed3/model_final.zip --name seed3_final

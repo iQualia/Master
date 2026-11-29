@@ -1,0 +1,13 @@
+--name seed3_stochastic --model runs/seed3/model_final.zip --stochastic --episodes 300
+--name seed3_ckpt1200k --model runs/seed3/checkpoints/sac_1200000_steps.zip --episodes 300
+--name seed3_ckpt1050k --model runs/seed3/checkpoints/sac_1050000_steps.zip --episodes 300
+--name seed3_ckpt900k --model runs/seed3/checkpoints/sac_900000_steps.zip --episodes 300
+--name seed3_ckpt750k --model runs/seed3/checkpoints/sac_750000_steps.zip --episodes 300
+--name seed3_ckpt1290k --model runs/seed3/checkpoints/sac_1290000_steps.zip --episodes 300
+--name seed1_stochastic --model runs/seed1/model_final.zip --stochastic --episodes 300
+--name seed1_noise_low --model runs/seed1/model_final.zip --noise 0.01 0.01 0.05 --episodes 300
+--name seed2_noise_low --model runs/seed2/model_final.zip --noise 0.01 0.01 0.05 --episodes 300
+--name seed1_noise_med --model runs/seed1/model_final.zip --noise 0.02 0.02 0.10 --episodes 300
+--name seed2_noise_med --model runs/seed2/model_final.zip --noise 0.02 0.02 0.10 --episodes 300
+--name seed1_noise_high --model runs/seed1/model_final.zip --noise 0.05 0.05 0.20 --episodes 300
+--name seed2_noise_high --model runs/seed2/model_final.zip --noise 0.05 0.05 0.20 --episodes 300

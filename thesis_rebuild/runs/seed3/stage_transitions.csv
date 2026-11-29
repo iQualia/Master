@@ -1,0 +1,5 @@
+total_episodes,from_stage,to_stage,episodes_in_stage,success_rate
+390,1,2,390,0.700
+690,2,3,300,0.830
+1067,3,4,377,0.550
+1467,4,5,400,0.480
