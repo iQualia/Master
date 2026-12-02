@@ -1,0 +1,81 @@
+[stderr] pybullet build time: Nov 28 2023 23:45:17
+[stderr] /home/iqraq/Reinforcement_Learning/Pybullet/.venv/lib/python3.10/site-packages/stable_baselines3/common/vec_env/patch_gym.py:49: UserWarning: You provided an OpenAI Gym environment. We strongly recommend transitioning to Gymnasium environments. Stable-Baselines3 is automatically wrapping your environments in a compatibility layer, which could potentially cause issues.
+  warnings.warn(
+======================================================================
+RESUME TRAINING WITH IMPROVED 6-STAGE CURRICULUM
+======================================================================
+Checkpoint: curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_150000_steps.zip
+Replay buffer: curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_replay_buffer_150000_steps.pkl
+Starting stage: 2
+Additional timesteps: 500000
+Log directory: curriculum_logs_resumed_20260104_182438
+Save directory: curriculum_runs/resumed_20260104_182438
+Device: cuda
+======================================================================
+
+Initializing environment with 6-stage curriculum...
+
+======================================================================
+CURRICULUM LEARNING ENVIRONMENT INITIALIZED
+======================================================================
+Starting Stage: 1
+Curriculum Enabled: True
+Log Directory: curriculum_logs_resumed_20260104_182438
+======================================================================
+
+
+Loading model from curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_150000_steps.zip...
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+✓ Model loaded successfully
+
+Loading replay buffer from curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_replay_buffer_150000_steps.pkl...
+✓ Replay buffer loaded successfully
+
+Resetting curriculum to Stage 2...
+✓ Curriculum reset to Stage 2
+  Stage criteria: {'visibility': True, 'distance': 0.22}
+  Success threshold: 65%
+
+Setting up callbacks...
+✓ Callbacks configured
+
+======================================================================
+STARTING RESUMED TRAINING
+======================================================================
+Training for 500000 additional steps...
+Checkpoints will be saved every 50000 steps to curriculum_runs/resumed_20260104_182438/checkpoints/
+
+Monitor curriculum progress:
+  - Check logs in: curriculum_logs_resumed_20260104_182438/
+  - Stage transitions: curriculum_logs_resumed_20260104_182438/stage_transitions.csv
+======================================================================
+
+Logging to curriculum_runs/20260103_154409/tensorboard/SAC_0
+----------------------------------
+| rollout/           |           |
+|    ep_len_mean     | 300       |
+|    ep_rew_mean     | 2.92e+03  |
+| time/              |           |
+|    episodes        | 500       |
+|    fps             | 4         |
+|    time_elapsed    | 148       |
+|    total_timesteps | 150600    |
+| train/             |           |
+|    actor_loss      | -1.21e+03 |
+|    critic_loss     | 1.08e+04  |
+|    ent_coef        | 1.42      |
+|    ent_coef_loss   | -0.0224   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 150497    |
+----------------------------------
+|    time_elapsed    | 148       |
+|    total_timesteps | 150600    |
+| train/             |           |
+|    actor_loss      | -1.21e+03 |
+|    critic_loss     | 1.08e+04  |
+|    ent_coef        | 1.42      |
+|    ent_coef_loss   | -0.0224   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 150497    |
+----------------------------------

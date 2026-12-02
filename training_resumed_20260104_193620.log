@@ -1,0 +1,1646 @@
+pybullet build time: Nov 28 2023 23:45:17
+/home/iqraq/Reinforcement_Learning/Pybullet/.venv/lib/python3.10/site-packages/stable_baselines3/common/vec_env/patch_gym.py:49: UserWarning: You provided an OpenAI Gym environment. We strongly recommend transitioning to Gymnasium environments. Stable-Baselines3 is automatically wrapping your environments in a compatibility layer, which could potentially cause issues.
+  warnings.warn(
+======================================================================
+RESUME TRAINING WITH IMPROVED 6-STAGE CURRICULUM
+======================================================================
+Checkpoint: curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_150000_steps.zip
+Replay buffer: curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_replay_buffer_150000_steps.pkl
+Starting stage: 2
+Additional timesteps: 500000
+Log directory: curriculum_logs_resumed_20260104_193622
+Save directory: curriculum_runs/resumed_20260104_193622
+Device: cuda
+======================================================================
+
+Initializing environment with 6-stage curriculum...
+
+======================================================================
+CURRICULUM LEARNING ENVIRONMENT INITIALIZED
+======================================================================
+Starting Stage: 1
+Curriculum Enabled: True
+Log Directory: curriculum_logs_resumed_20260104_193622
+======================================================================
+
+
+Loading model from curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_150000_steps.zip...
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+✓ Model loaded successfully
+
+Loading replay buffer from curriculum_runs/20260103_154409/checkpoints/sac_20260103_154409_replay_buffer_150000_steps.pkl...
+✓ Replay buffer loaded successfully
+
+Resetting curriculum to Stage 2...
+✓ Curriculum reset to Stage 2
+  Stage criteria: {'visibility': True, 'distance': 0.22}
+  Success threshold: 65%
+
+Setting up callbacks...
+✓ Callbacks configured (checkpoint + curriculum monitoring)
+
+======================================================================
+STARTING RESUMED TRAINING
+======================================================================
+Training for 500000 additional steps...
+Checkpoints will be saved every 50000 steps to curriculum_runs/resumed_20260104_193622/checkpoints/
+
+Monitor curriculum progress:
+  - Check logs in: curriculum_logs_resumed_20260104_193622/
+  - Stage transitions: curriculum_logs_resumed_20260104_193622/stage_transitions.csv
+======================================================================
+
+Logging to curriculum_runs/20260103_154409/tensorboard/SAC_0
+
+================================================================================
+CURRICULUM TRAINING STARTED
+================================================================================
+Start Time: 2026-01-04 19:36:24
+Device: cuda
+================================================================================
+
+Step:     100 | Time:   23.5s | Stage: 2 | Success:  0.0% | Distance: 0.2510
+Step:     200 | Time:   48.9s | Stage: 2 | Success:  0.0% | Distance: 0.3602
+Step:     300 | Time:   74.7s | Stage: 2 | Success:  0.0% | Distance: 0.4194
+Step:     400 | Time:  101.0s | Stage: 2 | Success:  0.0% | Distance: 0.3385
+Step:     500 | Time:  125.8s | Stage: 2 | Success:  0.0% | Distance: 0.3386
+Step:     600 | Time:  152.1s | Stage: 2 | Success:  0.0% | Distance: 0.3356
+------------------------------------
+| curriculum/          |           |
+|    stage             | 2         |
+|    success_rate      | 0         |
+| env/                 |           |
+|    alignment         | 0.716     |
+|    cube_visible      | 1         |
+|    distance_to_cube  | 0.336     |
+| reward/              |           |
+|    alignment_reward  | 0         |
+|    blind_approach    | False     |
+|    collision_penalty | 0         |
+|    distance_reward   | -0.113    |
+|    recovery_bonus    | 0         |
+|    total_reward      | 9.89      |
+|    visibility_reward | 10        |
+| rollout/             |           |
+|    ep_len_mean       | 300       |
+|    ep_rew_mean       | 2.92e+03  |
+| time/                |           |
+|    episodes          | 500       |
+|    fps               | 3         |
+|    time_elapsed      | 152       |
+|    total_timesteps   | 150600    |
+| train/               |           |
+|    actor_loss        | -1.21e+03 |
+|    critic_loss       | 1.04e+04  |
+|    ent_coef          | 1.41      |
+|    ent_coef_loss     | 0.0585    |
+|    learning_rate     | 0.0003    |
+|    n_updates         | 150497    |
+------------------------------------
+Step:     700 | Time:  177.2s | Stage: 2 | Success:  0.0% | Distance: 0.3100
+Step:     800 | Time:  202.0s | Stage: 2 | Success:  0.0% | Distance: 0.3086
+Step:     900 | Time:  227.4s | Stage: 2 | Success:  0.0% | Distance: 0.3049
+Step:    1000 | Time:  249.7s | Stage: 2 | Success:  0.0% | Distance: 0.3823
+Step:    1100 | Time:  272.9s | Stage: 2 | Success:  0.0% | Distance: 0.3473
+Step:    1200 | Time:  298.4s | Stage: 2 | Success:  0.0% | Distance: 0.3309
+Step:    1300 | Time:  322.2s | Stage: 2 | Success:  0.0% | Distance: 0.3498
+Step:    1400 | Time:  346.8s | Stage: 2 | Success:  0.0% | Distance: 0.3577
+Step:    1500 | Time:  371.7s | Stage: 2 | Success:  0.0% | Distance: 0.3721
+Step:    1600 | Time:  393.9s | Stage: 2 | Success:  0.0% | Distance: 0.3524
+Step:    1700 | Time:  417.2s | Stage: 2 | Success:  0.0% | Distance: 0.4023
+Step:    1800 | Time:  440.1s | Stage: 2 | Success:  0.0% | Distance: 0.2665
+Step:    1900 | Time:  464.8s | Stage: 2 | Success:  0.0% | Distance: 0.3080
+Step:    2000 | Time:  489.7s | Stage: 2 | Success:  0.0% | Distance: 0.3098
+Step:    2100 | Time:  515.3s | Stage: 2 | Success:  0.0% | Distance: 0.3103
+Step:    2200 | Time:  540.8s | Stage: 2 | Success:  0.0% | Distance: 0.3190
+Step:    2300 | Time:  565.6s | Stage: 2 | Success:  0.0% | Distance: 0.3156
+Step:    2400 | Time:  591.5s | Stage: 2 | Success:  0.0% | Distance: 0.2866
+Step:    2500 | Time:  614.1s | Stage: 2 | Success:  0.0% | Distance: 0.3308
+Step:    2600 | Time:  639.5s | Stage: 2 | Success:  0.0% | Distance: 0.2981
+Step:    2700 | Time:  665.3s | Stage: 2 | Success:  0.0% | Distance: 0.3132
+Step:    2800 | Time:  687.4s | Stage: 2 | Success:  0.0% | Distance: 0.3460
+Step:    2900 | Time:  706.7s | Stage: 2 | Success:  0.0% | Distance: 0.3552
+Step:    3000 | Time:  729.0s | Stage: 2 | Success:  0.0% | Distance: 0.2989
+Step:    3100 | Time:  751.4s | Stage: 2 | Success:  0.0% | Distance: 0.3296
+Step:    3200 | Time:  773.9s | Stage: 2 | Success:  0.0% | Distance: 0.3463
+Step:    3300 | Time:  797.8s | Stage: 2 | Success:  0.0% | Distance: 0.2146
+Step:    3400 | Time:  814.6s | Stage: 2 | Success:  0.0% | Distance: 0.4700
+Step:    3500 | Time:  834.4s | Stage: 2 | Success:  0.0% | Distance: 0.4825
+Step:    3600 | Time:  855.3s | Stage: 2 | Success:  0.0% | Distance: 0.4736
+Step:    3700 | Time:  878.6s | Stage: 2 | Success:  0.0% | Distance: 0.3655
+Step:    3800 | Time:  903.2s | Stage: 2 | Success:  0.0% | Distance: 0.3430
+Step:    3900 | Time:  926.3s | Stage: 2 | Success:  0.0% | Distance: 0.4615
+Step:    4000 | Time:  948.4s | Stage: 2 | Success:  0.0% | Distance: 0.4027
+Step:    4100 | Time:  972.1s | Stage: 2 | Success:  0.0% | Distance: 0.3854
+Step:    4200 | Time:  996.2s | Stage: 2 | Success:  0.0% | Distance: 0.2089
+Step:    4300 | Time: 1017.6s | Stage: 2 | Success:  0.0% | Distance: 0.3971
+Step:    4400 | Time: 1040.5s | Stage: 2 | Success:  0.0% | Distance: 0.3057
+Step:    4500 | Time: 1064.4s | Stage: 2 | Success:  0.0% | Distance: 0.3301
+Step:    4600 | Time: 1087.8s | Stage: 2 | Success:  0.0% | Distance: 0.3825
+Step:    4700 | Time: 1109.6s | Stage: 2 | Success:  0.0% | Distance: 0.3364
+Step:    4800 | Time: 1131.5s | Stage: 2 | Success:  0.0% | Distance: 0.2818
+Step:    4900 | Time: 1147.3s | Stage: 2 | Success:  0.0% | Distance: 0.2679
+Step:    5000 | Time: 1170.9s | Stage: 2 | Success:  0.0% | Distance: 0.2796
+Step:    5100 | Time: 1193.2s | Stage: 2 | Success:  0.0% | Distance: 0.3573
+Step:    5200 | Time: 1213.8s | Stage: 2 | Success:  0.0% | Distance: 0.3446
+Step:    5300 | Time: 1236.1s | Stage: 2 | Success:  0.0% | Distance: 0.3712
+Step:    5400 | Time: 1260.8s | Stage: 2 | Success:  0.0% | Distance: 0.3481
+Step:    5500 | Time: 1284.1s | Stage: 2 | Success:  0.0% | Distance: 0.3606
+Step:    5600 | Time: 1308.0s | Stage: 2 | Success:  0.0% | Distance: 0.3480
+Step:    5700 | Time: 1332.2s | Stage: 2 | Success:  0.0% | Distance: 0.2405
+Step:    5800 | Time: 1354.4s | Stage: 2 | Success:  0.0% | Distance: 0.3329
+Step:    5900 | Time: 1378.3s | Stage: 2 | Success:  0.0% | Distance: 0.3418
+Step:    6000 | Time: 1403.3s | Stage: 2 | Success:  0.0% | Distance: 0.3521
+Step:    6100 | Time: 1426.4s | Stage: 2 | Success:  0.0% | Distance: 0.4027
+Step:    6200 | Time: 1450.8s | Stage: 2 | Success:  0.0% | Distance: 0.3459
+Step:    6300 | Time: 1476.0s | Stage: 2 | Success:  0.0% | Distance: 0.3676
+Step:    6400 | Time: 1500.0s | Stage: 2 | Success:  0.0% | Distance: 0.3467
+Step:    6500 | Time: 1524.8s | Stage: 2 | Success:  0.0% | Distance: 0.3428
+Step:    6600 | Time: 1550.4s | Stage: 2 | Success:  0.0% | Distance: 0.3500
+Step:    6700 | Time: 1574.6s | Stage: 2 | Success:  0.0% | Distance: 0.3896
+Step:    6800 | Time: 1600.0s | Stage: 2 | Success:  0.0% | Distance: 0.3999
+Step:    6900 | Time: 1626.2s | Stage: 2 | Success:  0.0% | Distance: 0.3249
+Step:    7000 | Time: 1650.9s | Stage: 2 | Success:  0.0% | Distance: 0.2840
+Step:    7100 | Time: 1677.2s | Stage: 2 | Success:  0.0% | Distance: 0.3137
+Step:    7200 | Time: 1701.6s | Stage: 2 | Success:  0.0% | Distance: 0.3393
+Step:    7300 | Time: 1725.7s | Stage: 2 | Success:  0.0% | Distance: 0.3320
+Step:    7400 | Time: 1752.3s | Stage: 2 | Success:  0.0% | Distance: 0.2515
+Step:    7500 | Time: 1776.9s | Stage: 2 | Success:  0.0% | Distance: 0.3375
+Step:    7600 | Time: 1800.5s | Stage: 2 | Success:  0.0% | Distance: 0.3746
+Step:    7700 | Time: 1824.6s | Stage: 2 | Success:  0.0% | Distance: 0.3622
+Step:    7800 | Time: 1848.4s | Stage: 2 | Success:  0.0% | Distance: 0.3623
+Step:    7900 | Time: 1872.7s | Stage: 2 | Success:  0.0% | Distance: 0.3077
+Step:    8000 | Time: 1897.6s | Stage: 2 | Success:  0.0% | Distance: 0.2550
+Step:    8100 | Time: 1923.5s | Stage: 2 | Success:  0.0% | Distance: 0.3213
+Step:    8200 | Time: 1947.7s | Stage: 2 | Success:  0.0% | Distance: 0.3227
+Step:    8300 | Time: 1970.8s | Stage: 2 | Success:  0.0% | Distance: 0.3199
+Step:    8400 | Time: 1995.3s | Stage: 2 | Success:  0.0% | Distance: 0.3219
+Step:    8500 | Time: 2017.6s | Stage: 2 | Success:  0.0% | Distance: 0.3683
+Step:    8600 | Time: 2043.2s | Stage: 2 | Success:  0.0% | Distance: 0.3011
+Step:    8700 | Time: 2067.6s | Stage: 2 | Success:  0.0% | Distance: 0.3972
+Step:    8800 | Time: 2089.2s | Stage: 2 | Success:  0.0% | Distance: 0.3207
+Step:    8900 | Time: 2115.5s | Stage: 2 | Success:  0.0% | Distance: 0.3406
+Step:    9000 | Time: 2142.6s | Stage: 2 | Success:  0.0% | Distance: 0.3260
+Step:    9100 | Time: 2167.8s | Stage: 2 | Success:  0.0% | Distance: 0.3310
+Step:    9200 | Time: 2191.4s | Stage: 2 | Success:  0.0% | Distance: 0.3406
+Step:    9300 | Time: 2216.1s | Stage: 2 | Success:  0.0% | Distance: 0.3429
+Step:    9400 | Time: 2240.1s | Stage: 2 | Success:  0.0% | Distance: 0.3206
+Step:    9500 | Time: 2261.9s | Stage: 2 | Success:  0.0% | Distance: 0.3376
+Step:    9600 | Time: 2284.0s | Stage: 2 | Success:  0.0% | Distance: 0.3337
+Step:    9700 | Time: 2306.5s | Stage: 2 | Success:  0.0% | Distance: 0.3250
+Step:    9800 | Time: 2329.8s | Stage: 2 | Success:  0.0% | Distance: 0.3315
+Step:    9900 | Time: 2349.0s | Stage: 2 | Success:  0.0% | Distance: 0.3237
+Step:   10000 | Time: 2367.5s | Stage: 2 | Success:  0.0% | Distance: 0.4228
+Step:   10100 | Time: 2391.7s | Stage: 2 | Success:  0.0% | Distance: 0.4112
+Step:   10200 | Time: 2412.1s | Stage: 2 | Success:  0.0% | Distance: 0.3563
+Step:   10300 | Time: 2433.3s | Stage: 2 | Success:  0.0% | Distance: 0.3284
+Step:   10400 | Time: 2460.1s | Stage: 2 | Success:  0.0% | Distance: 0.3415
+Step:   10500 | Time: 2483.0s | Stage: 2 | Success:  0.0% | Distance: 0.2470
+Step:   10600 | Time: 2502.0s | Stage: 2 | Success:  0.0% | Distance: 0.4516
+Step:   10700 | Time: 2521.4s | Stage: 2 | Success:  0.0% | Distance: 0.4030
+Step:   10800 | Time: 2542.9s | Stage: 2 | Success:  0.0% | Distance: 0.3829
+Step:   10900 | Time: 2561.7s | Stage: 2 | Success:  0.0% | Distance: 0.3728
+Step:   11000 | Time: 2583.3s | Stage: 2 | Success:  0.0% | Distance: 0.4115
+Step:   11100 | Time: 2603.7s | Stage: 2 | Success:  0.0% | Distance: 0.3238
+Step:   11200 | Time: 2626.1s | Stage: 2 | Success:  0.0% | Distance: 0.3236
+Step:   11300 | Time: 2652.5s | Stage: 2 | Success:  0.0% | Distance: 0.3211
+Step:   11400 | Time: 2676.0s | Stage: 2 | Success:  0.0% | Distance: 0.2822
+Step:   11500 | Time: 2696.6s | Stage: 2 | Success:  0.0% | Distance: 0.4218
+Step:   11600 | Time: 2718.2s | Stage: 2 | Success:  0.0% | Distance: 0.3143
+Step:   11700 | Time: 2743.0s | Stage: 2 | Success:  0.0% | Distance: 0.4052
+Step:   11800 | Time: 2763.2s | Stage: 2 | Success:  0.0% | Distance: 0.2663
+Step:   11900 | Time: 2790.5s | Stage: 2 | Success:  0.0% | Distance: 0.2844
+Step:   12000 | Time: 2816.0s | Stage: 2 | Success:  0.0% | Distance: 0.3706
+Step:   12100 | Time: 2832.1s | Stage: 2 | Success:  0.0% | Distance: 0.3320
+Step:   12200 | Time: 2849.1s | Stage: 2 | Success:  0.0% | Distance: 0.3347
+Step:   12300 | Time: 2868.7s | Stage: 2 | Success:  0.0% | Distance: 0.3400
+Step:   12400 | Time: 2887.0s | Stage: 2 | Success:  0.0% | Distance: 0.4026
+Step:   12500 | Time: 2912.3s | Stage: 2 | Success:  0.0% | Distance: 0.3436
+Step:   12600 | Time: 2934.4s | Stage: 2 | Success:  0.0% | Distance: 0.3024
+Step:   12700 | Time: 2956.1s | Stage: 2 | Success:  0.0% | Distance: 0.2625
+Step:   12800 | Time: 2982.1s | Stage: 2 | Success:  0.0% | Distance: 0.2952
+Step:   12900 | Time: 3007.4s | Stage: 2 | Success:  0.0% | Distance: 0.2496
+Step:   13000 | Time: 3024.8s | Stage: 2 | Success:  0.0% | Distance: 0.3489
+Step:   13100 | Time: 3039.9s | Stage: 2 | Success:  0.0% | Distance: 0.3490
+Step:   13200 | Time: 3054.5s | Stage: 2 | Success:  0.0% | Distance: 0.3544
+Step:   13300 | Time: 3074.3s | Stage: 2 | Success:  0.0% | Distance: 0.2421
+Step:   13400 | Time: 3099.2s | Stage: 2 | Success:  0.0% | Distance: 0.2475
+Step:   13500 | Time: 3124.3s | Stage: 2 | Success:  0.0% | Distance: 0.2383
+Step:   13600 | Time: 3142.6s | Stage: 2 | Success:  0.0% | Distance: 0.3131
+Step:   13700 | Time: 3158.6s | Stage: 2 | Success:  0.0% | Distance: 0.3116
+Step:   13800 | Time: 3174.6s | Stage: 2 | Success:  0.0% | Distance: 0.3239
+Step:   13900 | Time: 3194.7s | Stage: 2 | Success:  0.0% | Distance: 0.2480
+Step:   14000 | Time: 3219.5s | Stage: 2 | Success:  0.0% | Distance: 0.2466
+Step:   14100 | Time: 3244.3s | Stage: 2 | Success:  0.0% | Distance: 0.2520
+Step:   14200 | Time: 3262.2s | Stage: 2 | Success:  0.0% | Distance: 0.3537
+Step:   14300 | Time: 3279.1s | Stage: 2 | Success:  0.0% | Distance: 0.3317
+Step:   14400 | Time: 3296.2s | Stage: 2 | Success:  0.0% | Distance: 0.3266
+Step:   14500 | Time: 3318.3s | Stage: 2 | Success:  0.0% | Distance: 0.2879
+Step:   14600 | Time: 3344.1s | Stage: 2 | Success:  0.0% | Distance: 0.2890
+Step:   14700 | Time: 3369.9s | Stage: 2 | Success:  0.0% | Distance: 0.2631
+Step:   14800 | Time: 3390.4s | Stage: 2 | Success:  0.0% | Distance: 0.3637
+Step:   14900 | Time: 3408.8s | Stage: 2 | Success:  0.0% | Distance: 0.3560
+Step:   15000 | Time: 3427.6s | Stage: 2 | Success:  0.0% | Distance: 0.3553
+Step:   15100 | Time: 3449.6s | Stage: 2 | Success:  0.0% | Distance: 0.2519
+Step:   15200 | Time: 3476.2s | Stage: 2 | Success:  0.0% | Distance: 0.2933
+Step:   15300 | Time: 3502.6s | Stage: 2 | Success:  0.0% | Distance: 0.2535
+Step:   15400 | Time: 3524.7s | Stage: 2 | Success:  0.0% | Distance: 0.4148
+Step:   15500 | Time: 3547.3s | Stage: 2 | Success:  0.0% | Distance: 0.4059
+Step:   15600 | Time: 3570.3s | Stage: 2 | Success:  0.0% | Distance: 0.4075
+Step:   15700 | Time: 3593.8s | Stage: 2 | Success:  0.0% | Distance: 0.3880
+Step:   15800 | Time: 3617.7s | Stage: 2 | Success:  0.0% | Distance: 0.3144
+Step:   15900 | Time: 3640.4s | Stage: 2 | Success:  0.0% | Distance: 0.3729
+Step:   16000 | Time: 3664.3s | Stage: 2 | Success:  0.0% | Distance: 0.3735
+Step:   16100 | Time: 3684.1s | Stage: 2 | Success:  0.0% | Distance: 0.3174
+Step:   16200 | Time: 3700.3s | Stage: 2 | Success:  0.0% | Distance: 0.3902
+Step:   16300 | Time: 3721.8s | Stage: 2 | Success:  0.0% | Distance: 0.2606
+Step:   16400 | Time: 3736.7s | Stage: 2 | Success:  0.0% | Distance: 0.2805
+Step:   16500 | Time: 3760.0s | Stage: 2 | Success:  0.0% | Distance: 0.2885
+Step:   16600 | Time: 3776.2s | Stage: 2 | Success:  0.0% | Distance: 0.3172
+Step:   16700 | Time: 3795.9s | Stage: 2 | Success:  0.0% | Distance: 0.3415
+Step:   16800 | Time: 3809.3s | Stage: 2 | Success:  0.0% | Distance: 0.3180
+Step:   16900 | Time: 3832.0s | Stage: 2 | Success:  0.0% | Distance: 0.3219
+Step:   17000 | Time: 3845.4s | Stage: 2 | Success:  0.0% | Distance: 0.4123
+Step:   17100 | Time: 3860.7s | Stage: 2 | Success:  0.0% | Distance: 0.3604
+Step:   17200 | Time: 3879.7s | Stage: 2 | Success:  0.0% | Distance: 0.3225
+Step:   17300 | Time: 3898.2s | Stage: 2 | Success:  0.0% | Distance: 0.3277
+Step:   17400 | Time: 3914.7s | Stage: 2 | Success:  0.0% | Distance: 0.3347
+Step:   17500 | Time: 3932.7s | Stage: 2 | Success:  0.0% | Distance: 0.3625
+Step:   17600 | Time: 3949.9s | Stage: 2 | Success:  0.0% | Distance: 0.4007
+Step:   17700 | Time: 3967.5s | Stage: 2 | Success:  0.0% | Distance: 0.3830
+Step:   17800 | Time: 3991.3s | Stage: 2 | Success:  0.0% | Distance: 0.3314
+Step:   17900 | Time: 4014.1s | Stage: 2 | Success:  0.0% | Distance: 0.3831
+Step:   18000 | Time: 4039.4s | Stage: 2 | Success:  0.0% | Distance: 0.3362
+Step:   18100 | Time: 4061.8s | Stage: 2 | Success:  0.0% | Distance: 0.3432
+Step:   18200 | Time: 4085.3s | Stage: 2 | Success:  0.0% | Distance: 0.2375
+Step:   18300 | Time: 4108.9s | Stage: 2 | Success:  0.0% | Distance: 0.2172
+Step:   18400 | Time: 4132.8s | Stage: 2 | Success:  0.0% | Distance: 0.3301
+Step:   18500 | Time: 4157.6s | Stage: 2 | Success:  0.0% | Distance: 0.1851
+Step:   18600 | Time: 4184.5s | Stage: 2 | Success:  0.0% | Distance: 0.2968
+Step:   18700 | Time: 4209.7s | Stage: 2 | Success:  0.0% | Distance: 0.2487
+Step:   18800 | Time: 4237.4s | Stage: 2 | Success:  0.0% | Distance: 0.2475
+Step:   18900 | Time: 4266.4s | Stage: 2 | Success:  0.0% | Distance: 0.2704
+Step:   19000 | Time: 4291.9s | Stage: 2 | Success:  0.0% | Distance: 0.4088
+Step:   19100 | Time: 4319.6s | Stage: 2 | Success:  0.0% | Distance: 0.3204
+Step:   19200 | Time: 4347.3s | Stage: 2 | Success:  0.0% | Distance: 0.2980
+Step:   19300 | Time: 4374.4s | Stage: 2 | Success:  0.0% | Distance: 0.2733
+Step:   19400 | Time: 4401.2s | Stage: 2 | Success:  0.0% | Distance: 0.3045
+Step:   19500 | Time: 4428.1s | Stage: 2 | Success:  0.0% | Distance: 0.2765
+Step:   19600 | Time: 4454.9s | Stage: 2 | Success:  0.0% | Distance: 0.2734
+Step:   19700 | Time: 4482.6s | Stage: 2 | Success:  0.0% | Distance: 0.2657
+Step:   19800 | Time: 4511.3s | Stage: 2 | Success:  0.0% | Distance: 0.2392
+Step:   19900 | Time: 4536.7s | Stage: 2 | Success:  0.0% | Distance: 0.2583
+Step:   20000 | Time: 4565.9s | Stage: 2 | Success:  0.0% | Distance: 0.2597
+Step:   20100 | Time: 4594.4s | Stage: 2 | Success:  0.0% | Distance: 0.2259
+Step:   20200 | Time: 4622.1s | Stage: 2 | Success:  0.0% | Distance: 0.2926
+Step:   20300 | Time: 4650.3s | Stage: 2 | Success:  0.0% | Distance: 0.2884
+Step:   20400 | Time: 4679.4s | Stage: 2 | Success:  0.0% | Distance: 0.2662
+Step:   20500 | Time: 4706.0s | Stage: 2 | Success:  0.0% | Distance: 0.2888
+Step:   20600 | Time: 4734.4s | Stage: 2 | Success:  0.0% | Distance: 0.2769
+Step:   20700 | Time: 4763.5s | Stage: 2 | Success:  0.0% | Distance: 0.2784
+Step:   20800 | Time: 4790.7s | Stage: 2 | Success:  0.0% | Distance: 0.2183
+Step:   20900 | Time: 4820.1s | Stage: 2 | Success:  0.0% | Distance: 0.2257
+Step:   21000 | Time: 4849.6s | Stage: 2 | Success:  0.0% | Distance: 0.2564
+Step:   21100 | Time: 4875.8s | Stage: 2 | Success:  0.0% | Distance: 0.2754
+Step:   21200 | Time: 4904.4s | Stage: 2 | Success:  0.0% | Distance: 0.2646
+Step:   21300 | Time: 4933.5s | Stage: 2 | Success:  0.0% | Distance: 0.2726
+Step:   21400 | Time: 4960.8s | Stage: 2 | Success:  0.0% | Distance: 0.2321
+Step:   21500 | Time: 4989.3s | Stage: 2 | Success:  0.0% | Distance: 0.2296
+Step:   21600 | Time: 5018.1s | Stage: 2 | Success:  0.0% | Distance: 0.2493
+Step:   21700 | Time: 5044.9s | Stage: 2 | Success:  0.0% | Distance: 0.2536
+Step:   21800 | Time: 5073.2s | Stage: 2 | Success:  0.0% | Distance: 0.2459
+Step:   21900 | Time: 5101.7s | Stage: 2 | Success:  0.0% | Distance: 0.2530
+Step:   22000 | Time: 5127.8s | Stage: 2 | Success:  0.0% | Distance: 0.2696
+Step:   22100 | Time: 5153.9s | Stage: 2 | Success:  0.0% | Distance: 0.2670
+Step:   22200 | Time: 5178.8s | Stage: 2 | Success:  0.0% | Distance: 0.2638
+Step:   22300 | Time: 5205.1s | Stage: 2 | Success:  0.0% | Distance: 0.2802
+Step:   22400 | Time: 5230.3s | Stage: 2 | Success:  0.0% | Distance: 0.2830
+Step:   22500 | Time: 5255.4s | Stage: 2 | Success:  0.0% | Distance: 0.2762
+Step:   22600 | Time: 5279.7s | Stage: 2 | Success:  0.0% | Distance: 0.2817
+Step:   22700 | Time: 5304.9s | Stage: 2 | Success:  0.0% | Distance: 0.2926
+Step:   22800 | Time: 5330.3s | Stage: 2 | Success:  0.0% | Distance: 0.2791
+Step:   22900 | Time: 5355.6s | Stage: 2 | Success:  0.0% | Distance: 0.3117
+Step:   23000 | Time: 5382.7s | Stage: 2 | Success:  0.0% | Distance: 0.2900
+Step:   23100 | Time: 5410.7s | Stage: 2 | Success:  0.0% | Distance: 0.2760
+Step:   23200 | Time: 5436.3s | Stage: 2 | Success:  0.0% | Distance: 0.2653
+Step:   23300 | Time: 5464.2s | Stage: 2 | Success:  0.0% | Distance: 0.2583
+Step:   23400 | Time: 5492.0s | Stage: 2 | Success:  0.0% | Distance: 0.2677
+Step:   23500 | Time: 5517.8s | Stage: 2 | Success:  0.0% | Distance: 0.3140
+Step:   23600 | Time: 5545.4s | Stage: 2 | Success:  0.0% | Distance: 0.2924
+Step:   23700 | Time: 5573.3s | Stage: 2 | Success:  0.0% | Distance: 0.2887
+Step:   23800 | Time: 5599.1s | Stage: 2 | Success:  0.0% | Distance: 0.2943
+Step:   23900 | Time: 5625.9s | Stage: 2 | Success:  0.0% | Distance: 0.3086
+Step:   24000 | Time: 5653.5s | Stage: 2 | Success:  0.0% | Distance: 0.2731
+Step:   24100 | Time: 5678.5s | Stage: 2 | Success:  0.0% | Distance: 0.2647
+Step:   24200 | Time: 5704.4s | Stage: 2 | Success:  0.0% | Distance: 0.3034
+Step:   24300 | Time: 5731.5s | Stage: 2 | Success:  0.0% | Distance: 0.4174
+Step:   24400 | Time: 5755.5s | Stage: 2 | Success:  0.0% | Distance: 0.3451
+Step:   24500 | Time: 5781.2s | Stage: 2 | Success:  0.0% | Distance: 0.3405
+Step:   24600 | Time: 5806.7s | Stage: 2 | Success:  0.0% | Distance: 0.3465
+Step:   24700 | Time: 5829.6s | Stage: 2 | Success:  0.0% | Distance: 0.3068
+Step:   24800 | Time: 5854.2s | Stage: 2 | Success:  0.0% | Distance: 0.3240
+Step:   24900 | Time: 5879.0s | Stage: 2 | Success:  0.0% | Distance: 0.3237
+Step:   25000 | Time: 5902.7s | Stage: 2 | Success:  0.0% | Distance: 0.3248
+Step:   25100 | Time: 5926.4s | Stage: 2 | Success:  0.0% | Distance: 0.3155
+Step:   25200 | Time: 5950.1s | Stage: 2 | Success:  0.0% | Distance: 0.3266
+Step:   25300 | Time: 5972.5s | Stage: 2 | Success:  0.0% | Distance: 0.3143
+Step:   25400 | Time: 5996.1s | Stage: 2 | Success:  0.0% | Distance: 0.3299
+Step:   25500 | Time: 6022.2s | Stage: 2 | Success:  0.0% | Distance: 0.3487
+Step:   25600 | Time: 6045.4s | Stage: 2 | Success:  0.0% | Distance: 0.2786
+Step:   25700 | Time: 6069.7s | Stage: 2 | Success:  0.0% | Distance: 0.2907
+Step:   25800 | Time: 6093.5s | Stage: 2 | Success:  0.0% | Distance: 0.3551
+Step:   25900 | Time: 6115.7s | Stage: 2 | Success:  0.0% | Distance: 0.3703
+Step:   26000 | Time: 6138.2s | Stage: 2 | Success:  0.0% | Distance: 0.3626
+Step:   26100 | Time: 6161.9s | Stage: 2 | Success:  0.0% | Distance: 0.3186
+Step:   26200 | Time: 6185.2s | Stage: 2 | Success:  0.0% | Distance: 0.3399
+Step:   26300 | Time: 6207.6s | Stage: 2 | Success:  0.0% | Distance: 0.3267
+Step:   26400 | Time: 6232.0s | Stage: 2 | Success:  0.0% | Distance: 0.3359
+Step:   26500 | Time: 6253.8s | Stage: 2 | Success:  0.0% | Distance: 0.3344
+Step:   26600 | Time: 6277.2s | Stage: 2 | Success:  0.0% | Distance: 0.3654
+Step:   26700 | Time: 6299.7s | Stage: 2 | Success:  0.0% | Distance: 0.3535
+Step:   26800 | Time: 6322.0s | Stage: 2 | Success:  0.0% | Distance: 0.3708
+Step:   26900 | Time: 6345.2s | Stage: 2 | Success:  0.0% | Distance: 0.3215
+Step:   27000 | Time: 6367.6s | Stage: 2 | Success:  0.0% | Distance: 0.3392
+Step:   27100 | Time: 6390.5s | Stage: 2 | Success:  0.0% | Distance: 0.3196
+Step:   27200 | Time: 6413.4s | Stage: 2 | Success:  0.0% | Distance: 0.3336
+Step:   27300 | Time: 6438.0s | Stage: 2 | Success:  0.0% | Distance: 0.2976
+Step:   27400 | Time: 6460.4s | Stage: 2 | Success:  0.0% | Distance: 0.3224
+Step:   27500 | Time: 6483.4s | Stage: 2 | Success:  0.0% | Distance: 0.3426
+Step:   27600 | Time: 6508.4s | Stage: 2 | Success:  0.0% | Distance: 0.3466
+Step:   27700 | Time: 6531.9s | Stage: 2 | Success:  0.0% | Distance: 0.2915
+Step:   27800 | Time: 6554.8s | Stage: 2 | Success:  0.0% | Distance: 0.3440
+Step:   27900 | Time: 6576.0s | Stage: 2 | Success:  0.0% | Distance: 0.3537
+Step:   28000 | Time: 6597.8s | Stage: 2 | Success:  0.0% | Distance: 0.3531
+Step:   28100 | Time: 6621.6s | Stage: 2 | Success:  0.0% | Distance: 0.3261
+Step:   28200 | Time: 6645.9s | Stage: 2 | Success:  0.0% | Distance: 0.3422
+Step:   28300 | Time: 6669.2s | Stage: 2 | Success:  0.0% | Distance: 0.3253
+Step:   28400 | Time: 6691.0s | Stage: 2 | Success:  0.0% | Distance: 0.3896
+Step:   28500 | Time: 6713.2s | Stage: 2 | Success:  0.0% | Distance: 0.4133
+Step:   28600 | Time: 6734.2s | Stage: 2 | Success:  0.0% | Distance: 0.4820
+Step:   28700 | Time: 6757.2s | Stage: 2 | Success:  0.0% | Distance: 0.4022
+Step:   28800 | Time: 6777.6s | Stage: 2 | Success:  0.0% | Distance: 0.4813
+Step:   28900 | Time: 6799.0s | Stage: 2 | Success:  0.0% | Distance: 0.3981
+Step:   29000 | Time: 6820.9s | Stage: 2 | Success:  0.0% | Distance: 0.3900
+Step:   29100 | Time: 6843.9s | Stage: 2 | Success:  0.0% | Distance: 0.3216
+Step:   29200 | Time: 6863.8s | Stage: 2 | Success:  0.0% | Distance: 0.4893
+Step:   29300 | Time: 6886.6s | Stage: 2 | Success:  0.0% | Distance: 0.4992
+Step:   29400 | Time: 6904.8s | Stage: 2 | Success:  0.0% | Distance: 0.3971
+Step:   29500 | Time: 6925.7s | Stage: 2 | Success:  0.0% | Distance: 0.4702
+Step:   29600 | Time: 6949.0s | Stage: 2 | Success:  0.0% | Distance: 0.4693
+Step:   29700 | Time: 6972.8s | Stage: 2 | Success:  0.0% | Distance: 0.3156
+Step:   29800 | Time: 6994.1s | Stage: 2 | Success:  0.0% | Distance: 0.4650
+Step:   29900 | Time: 7015.0s | Stage: 2 | Success:  0.0% | Distance: 0.1930
+Stage 2 | Episode 100/350 | Success: 0.00% (target: 65%) | Progress: 0%
+Step:   30000 | Time: 7036.4s | Stage: 2 | Success:  0.0% | Distance: 0.3735
+Step:   30100 | Time: 7056.3s | Stage: 2 | Success:  0.0% | Distance: 0.4431
+Step:   30200 | Time: 7080.1s | Stage: 2 | Success:  0.0% | Distance: 0.4157
+Step:   30300 | Time: 7103.6s | Stage: 2 | Success:  0.0% | Distance: 0.2172
+Step:   30400 | Time: 7125.4s | Stage: 2 | Success:  0.0% | Distance: 0.4874
+Step:   30500 | Time: 7146.9s | Stage: 2 | Success:  0.0% | Distance: 0.2540
+Step:   30600 | Time: 7169.4s | Stage: 2 | Success:  0.0% | Distance: 0.3535
+------------------------------------
+| curriculum/          |           |
+|    stage             | 2         |
+|    success_rate      | 0         |
+| env/                 |           |
+|    alignment         | 0.68      |
+|    cube_visible      | 1         |
+|    distance_to_cube  | 0.353     |
+| reward/              |           |
+|    alignment_reward  | 0         |
+|    approach_rate     | 0         |
+|    blind_approach    | False     |
+|    collision_penalty | 0         |
+|    distance_reward   | -0.125    |
+|    recovery_bonus    | 0         |
+|    total_reward      | 9.88      |
+|    visibility_reward | 10        |
+| rollout/             |           |
+|    ep_len_mean       | 300       |
+|    ep_rew_mean       | 2.55e+03  |
+| time/                |           |
+|    episodes          | 600       |
+|    fps               | 4         |
+|    time_elapsed      | 7169      |
+|    total_timesteps   | 180600    |
+| train/               |           |
+|    actor_loss        | -1.09e+03 |
+|    critic_loss       | 8.7e+03   |
+|    ent_coef          | 1.16      |
+|    ent_coef_loss     | -0.00474  |
+|    learning_rate     | 0.0003    |
+|    n_updates         | 180497    |
+------------------------------------
+Step:   30700 | Time: 7189.8s | Stage: 2 | Success:  0.0% | Distance: 0.4011
+Step:   30800 | Time: 7211.8s | Stage: 2 | Success:  0.0% | Distance: 0.2713
+Step:   30900 | Time: 7235.7s | Stage: 2 | Success:  0.0% | Distance: 0.4701
+Step:   31000 | Time: 7258.7s | Stage: 2 | Success:  0.0% | Distance: 0.1796
+Step:   31100 | Time: 7286.5s | Stage: 2 | Success:  0.0% | Distance: 0.3448
+Step:   31200 | Time: 7309.6s | Stage: 2 | Success:  0.0% | Distance: 0.4726
+Step:   31300 | Time: 7333.9s | Stage: 2 | Success:  0.0% | Distance: 0.2398
+Step:   31400 | Time: 7361.2s | Stage: 2 | Success:  0.0% | Distance: 0.1922
+Step:   31500 | Time: 7387.9s | Stage: 2 | Success:  0.0% | Distance: 0.2457
+Step:   31600 | Time: 7412.3s | Stage: 2 | Success:  0.0% | Distance: 0.3898
+Step:   31700 | Time: 7438.5s | Stage: 2 | Success:  0.0% | Distance: 0.1795
+Step:   31800 | Time: 7463.4s | Stage: 2 | Success:  0.0% | Distance: 0.4229
+Step:   31900 | Time: 7486.1s | Stage: 2 | Success:  0.0% | Distance: 0.4535
+Step:   32000 | Time: 7512.9s | Stage: 2 | Success:  0.0% | Distance: 0.3102
+Step:   32100 | Time: 7538.8s | Stage: 2 | Success:  0.0% | Distance: 0.3386
+Step:   32200 | Time: 7563.0s | Stage: 2 | Success:  0.0% | Distance: 0.4314
+Step:   32300 | Time: 7588.3s | Stage: 2 | Success:  0.0% | Distance: 0.3910
+Step:   32400 | Time: 7612.2s | Stage: 2 | Success:  0.0% | Distance: 0.2437
+Step:   32500 | Time: 7635.6s | Stage: 2 | Success:  0.0% | Distance: 0.3138
+Step:   32600 | Time: 7660.5s | Stage: 2 | Success:  0.0% | Distance: 0.2842
+Step:   32700 | Time: 7685.9s | Stage: 2 | Success:  0.0% | Distance: 0.3079
+Step:   32800 | Time: 7710.4s | Stage: 2 | Success:  0.0% | Distance: 0.2792
+Step:   32900 | Time: 7733.1s | Stage: 2 | Success:  0.0% | Distance: 0.4821
+Step:   33000 | Time: 7759.4s | Stage: 2 | Success:  0.0% | Distance: 0.3646
+Step:   33100 | Time: 7781.9s | Stage: 2 | Success:  0.0% | Distance: 0.3713
+Step:   33200 | Time: 7806.8s | Stage: 2 | Success:  0.0% | Distance: 0.3309
+Step:   33300 | Time: 7831.7s | Stage: 2 | Success:  0.0% | Distance: 0.4158
+Step:   33400 | Time: 7855.0s | Stage: 2 | Success:  0.0% | Distance: 0.3291
+Step:   33500 | Time: 7880.1s | Stage: 2 | Success:  0.0% | Distance: 0.3741
+Step:   33600 | Time: 7906.1s | Stage: 2 | Success:  0.0% | Distance: 0.2880
+Step:   33700 | Time: 7929.7s | Stage: 2 | Success:  0.0% | Distance: 0.2851
+Step:   33800 | Time: 7954.3s | Stage: 2 | Success:  0.0% | Distance: 0.4071
+Step:   33900 | Time: 7979.0s | Stage: 2 | Success:  0.0% | Distance: 0.4104
+Step:   34000 | Time: 8002.7s | Stage: 2 | Success:  0.0% | Distance: 0.2454
+Step:   34100 | Time: 8026.6s | Stage: 2 | Success:  0.0% | Distance: 0.4645
+Step:   34200 | Time: 8052.5s | Stage: 2 | Success:  0.0% | Distance: 0.3677
+Step:   34300 | Time: 8075.6s | Stage: 2 | Success:  0.0% | Distance: 0.2375
+Step:   34400 | Time: 8100.4s | Stage: 2 | Success:  0.0% | Distance: 0.2856
+Step:   34500 | Time: 8123.9s | Stage: 2 | Success:  0.0% | Distance: 0.3532
+Step:   34600 | Time: 8147.6s | Stage: 2 | Success:  0.0% | Distance: 0.2697
+Step:   34700 | Time: 8173.8s | Stage: 2 | Success:  0.0% | Distance: 0.2952
+Step:   34800 | Time: 8199.1s | Stage: 2 | Success:  0.0% | Distance: 0.3240
+Step:   34900 | Time: 8223.1s | Stage: 2 | Success:  0.0% | Distance: 0.2093
+Step:   35000 | Time: 8248.3s | Stage: 2 | Success:  0.0% | Distance: 0.2619
+Step:   35100 | Time: 8274.0s | Stage: 2 | Success:  0.0% | Distance: 0.2570
+Step:   35200 | Time: 8296.4s | Stage: 2 | Success:  0.0% | Distance: 0.2821
+Step:   35300 | Time: 8321.3s | Stage: 2 | Success:  0.0% | Distance: 0.2375
+Step:   35400 | Time: 8346.8s | Stage: 2 | Success:  0.0% | Distance: 0.2524
+Step:   35500 | Time: 8370.9s | Stage: 2 | Success:  0.0% | Distance: 0.2950
+Step:   35600 | Time: 8396.4s | Stage: 2 | Success:  0.0% | Distance: 0.4221
+Step:   35700 | Time: 8422.0s | Stage: 2 | Success:  0.0% | Distance: 0.3183
+Step:   35800 | Time: 8447.6s | Stage: 2 | Success:  0.0% | Distance: 0.2803
+Step:   35900 | Time: 8474.5s | Stage: 2 | Success:  0.0% | Distance: 0.3175
+Step:   36000 | Time: 8501.6s | Stage: 2 | Success:  0.0% | Distance: 0.3508
+Step:   36100 | Time: 8526.8s | Stage: 2 | Success:  0.0% | Distance: 0.3092
+Step:   36200 | Time: 8553.8s | Stage: 2 | Success:  0.0% | Distance: 0.2733
+Step:   36300 | Time: 8582.3s | Stage: 2 | Success:  0.0% | Distance: 0.2622
+Step:   36400 | Time: 8607.6s | Stage: 2 | Success:  0.0% | Distance: 0.2236
+Step:   36500 | Time: 8634.3s | Stage: 2 | Success:  0.0% | Distance: 0.2619
+Step:   36600 | Time: 8661.9s | Stage: 2 | Success:  0.0% | Distance: 0.2511
+Step:   36700 | Time: 8685.9s | Stage: 2 | Success:  0.0% | Distance: 0.1899
+Step:   36800 | Time: 8713.3s | Stage: 2 | Success:  0.0% | Distance: 0.2493
+Step:   36900 | Time: 8740.1s | Stage: 2 | Success:  0.0% | Distance: 0.2910
+Step:   37000 | Time: 8764.9s | Stage: 2 | Success:  0.0% | Distance: 0.2861
+Step:   37100 | Time: 8791.8s | Stage: 2 | Success:  0.0% | Distance: 0.2921
+Step:   37200 | Time: 8819.1s | Stage: 2 | Success:  0.0% | Distance: 0.2688
+Step:   37300 | Time: 8845.3s | Stage: 2 | Success:  0.0% | Distance: 0.2766
+Step:   37400 | Time: 8873.1s | Stage: 2 | Success:  0.0% | Distance: 0.2738
+Step:   37500 | Time: 8901.6s | Stage: 2 | Success:  0.0% | Distance: 0.2981
+Step:   37600 | Time: 8926.2s | Stage: 2 | Success:  0.0% | Distance: 0.2768
+Step:   37700 | Time: 8952.2s | Stage: 2 | Success:  0.0% | Distance: 0.2464
+Step:   37800 | Time: 8978.6s | Stage: 2 | Success:  0.0% | Distance: 0.2736
+Step:   37900 | Time: 9002.5s | Stage: 2 | Success:  0.0% | Distance: 0.2782
+Step:   38000 | Time: 9028.6s | Stage: 2 | Success:  0.0% | Distance: 0.2973
+Step:   38100 | Time: 9055.6s | Stage: 2 | Success:  0.0% | Distance: 0.2834
+Step:   38200 | Time: 9079.9s | Stage: 2 | Success:  0.0% | Distance: 0.2909
+Step:   38300 | Time: 9108.9s | Stage: 2 | Success:  0.0% | Distance: 0.2858
+Step:   38400 | Time: 9137.1s | Stage: 2 | Success:  0.0% | Distance: 0.2817
+Step:   38500 | Time: 9161.7s | Stage: 2 | Success:  0.0% | Distance: 0.3246
+Step:   38600 | Time: 9187.9s | Stage: 2 | Success:  0.0% | Distance: 0.3308
+Step:   38700 | Time: 9214.7s | Stage: 2 | Success:  0.0% | Distance: 0.3566
+Step:   38800 | Time: 9240.1s | Stage: 2 | Success:  0.0% | Distance: 0.2830
+Step:   38900 | Time: 9267.8s | Stage: 2 | Success:  0.0% | Distance: 0.2819
+Step:   39000 | Time: 9295.0s | Stage: 2 | Success:  0.0% | Distance: 0.2872
+Step:   39100 | Time: 9319.8s | Stage: 2 | Success:  0.0% | Distance: 0.3141
+Step:   39200 | Time: 9346.3s | Stage: 2 | Success:  0.0% | Distance: 0.3058
+Step:   39300 | Time: 9371.1s | Stage: 2 | Success:  0.0% | Distance: 0.2775
+Step:   39400 | Time: 9395.6s | Stage: 2 | Success:  0.0% | Distance: 0.3016
+Step:   39500 | Time: 9420.4s | Stage: 2 | Success:  0.0% | Distance: 0.3085
+Step:   39600 | Time: 9446.0s | Stage: 2 | Success:  0.0% | Distance: 0.3100
+Step:   39700 | Time: 9469.6s | Stage: 2 | Success:  0.0% | Distance: 0.2676
+Step:   39800 | Time: 9493.9s | Stage: 2 | Success:  0.0% | Distance: 0.2921
+Step:   39900 | Time: 9519.6s | Stage: 2 | Success:  0.0% | Distance: 0.2814
+Step:   40000 | Time: 9543.7s | Stage: 2 | Success:  0.0% | Distance: 0.2985
+Step:   40100 | Time: 9569.4s | Stage: 2 | Success:  0.0% | Distance: 0.3167
+Step:   40200 | Time: 9594.9s | Stage: 2 | Success:  0.0% | Distance: 0.3000
+Step:   40300 | Time: 9616.1s | Stage: 2 | Success:  0.0% | Distance: 0.3443
+Step:   40400 | Time: 9636.3s | Stage: 2 | Success:  0.0% | Distance: 0.3189
+Step:   40500 | Time: 9655.0s | Stage: 2 | Success:  0.0% | Distance: 0.3353
+Step:   40600 | Time: 9673.8s | Stage: 2 | Success:  0.0% | Distance: 0.3331
+Step:   40700 | Time: 9691.2s | Stage: 2 | Success:  0.0% | Distance: 0.3410
+Step:   40800 | Time: 9707.3s | Stage: 2 | Success:  0.0% | Distance: 0.3489
+Step:   40900 | Time: 9724.8s | Stage: 2 | Success:  0.0% | Distance: 0.3635
+Step:   41000 | Time: 9739.0s | Stage: 2 | Success:  0.0% | Distance: 0.3556
+Step:   41100 | Time: 9752.9s | Stage: 2 | Success:  0.0% | Distance: 0.3637
+Step:   41200 | Time: 9768.6s | Stage: 2 | Success:  0.0% | Distance: 0.3605
+Step:   41300 | Time: 9785.3s | Stage: 2 | Success:  0.0% | Distance: 0.3025
+Step:   41400 | Time: 9805.7s | Stage: 2 | Success:  0.0% | Distance: 0.3332
+Step:   41500 | Time: 9826.1s | Stage: 2 | Success:  0.0% | Distance: 0.2584
+Step:   41600 | Time: 9846.2s | Stage: 2 | Success:  0.0% | Distance: 0.3056
+Step:   41700 | Time: 9867.5s | Stage: 2 | Success:  0.0% | Distance: 0.3081
+Step:   41800 | Time: 9889.4s | Stage: 2 | Success:  0.0% | Distance: 0.2046
+Step:   41900 | Time: 9908.1s | Stage: 2 | Success:  0.0% | Distance: 0.4136
+Step:   42000 | Time: 9929.7s | Stage: 2 | Success:  0.0% | Distance: 0.2658
+Step:   42100 | Time: 9951.5s | Stage: 2 | Success:  0.0% | Distance: 0.2052
+Step:   42200 | Time: 9974.7s | Stage: 2 | Success:  0.0% | Distance: 0.2895
+Step:   42300 | Time: 10001.8s | Stage: 2 | Success:  0.0% | Distance: 0.3195
+Step:   42400 | Time: 10027.3s | Stage: 2 | Success:  0.0% | Distance: 0.3128
+Step:   42500 | Time: 10053.4s | Stage: 2 | Success:  0.0% | Distance: 0.2771
+Step:   42600 | Time: 10080.5s | Stage: 2 | Success:  0.0% | Distance: 0.2789
+Step:   42700 | Time: 10105.4s | Stage: 2 | Success:  0.0% | Distance: 0.2838
+Step:   42800 | Time: 10133.3s | Stage: 2 | Success:  0.0% | Distance: 0.3306
+Step:   42900 | Time: 10161.7s | Stage: 2 | Success:  0.0% | Distance: 0.2999
+Step:   43000 | Time: 10187.0s | Stage: 2 | Success:  0.0% | Distance: 0.3096
+Step:   43100 | Time: 10214.0s | Stage: 2 | Success:  0.0% | Distance: 0.3101
+Step:   43200 | Time: 10239.7s | Stage: 2 | Success:  0.0% | Distance: 0.3387
+Step:   43300 | Time: 10264.1s | Stage: 2 | Success:  0.0% | Distance: 0.4190
+Step:   43400 | Time: 10288.6s | Stage: 2 | Success:  0.0% | Distance: 0.3913
+Step:   43500 | Time: 10314.8s | Stage: 2 | Success:  0.0% | Distance: 0.2836
+Step:   43600 | Time: 10340.5s | Stage: 2 | Success:  0.0% | Distance: 0.3058
+Step:   43700 | Time: 10368.9s | Stage: 2 | Success:  0.0% | Distance: 0.2976
+Step:   43800 | Time: 10394.9s | Stage: 2 | Success:  0.0% | Distance: 0.3105
+Step:   43900 | Time: 10419.7s | Stage: 2 | Success:  0.0% | Distance: 0.3384
+Step:   44000 | Time: 10445.9s | Stage: 2 | Success:  0.0% | Distance: 0.2679
+Step:   44100 | Time: 10472.3s | Stage: 2 | Success:  0.0% | Distance: 0.2788
+Step:   44200 | Time: 10496.4s | Stage: 2 | Success:  0.0% | Distance: 0.3170
+Step:   44300 | Time: 10523.3s | Stage: 2 | Success:  0.0% | Distance: 0.2600
+Step:   44400 | Time: 10549.3s | Stage: 2 | Success:  0.0% | Distance: 0.2806
+Step:   44500 | Time: 10575.0s | Stage: 2 | Success:  0.0% | Distance: 0.2470
+Step:   44600 | Time: 10601.6s | Stage: 2 | Success:  0.0% | Distance: 0.2810
+Step:   44700 | Time: 10628.0s | Stage: 2 | Success:  0.0% | Distance: 0.2648
+Step:   44800 | Time: 10653.0s | Stage: 2 | Success:  0.0% | Distance: 0.2832
+Step:   44900 | Time: 10679.9s | Stage: 2 | Success:  0.0% | Distance: 0.2688
+Step:   45000 | Time: 10708.1s | Stage: 2 | Success:  0.0% | Distance: 0.2574
+Step:   45100 | Time: 10732.5s | Stage: 2 | Success:  0.0% | Distance: 0.2676
+Step:   45200 | Time: 10759.8s | Stage: 2 | Success:  0.0% | Distance: 0.2413
+Step:   45300 | Time: 10786.3s | Stage: 2 | Success:  0.0% | Distance: 0.2676
+Step:   45400 | Time: 10810.0s | Stage: 2 | Success:  0.0% | Distance: 0.2794
+Step:   45500 | Time: 10835.3s | Stage: 2 | Success:  0.0% | Distance: 0.2993
+Step:   45600 | Time: 10860.9s | Stage: 2 | Success:  0.0% | Distance: 0.2914
+Step:   45700 | Time: 10886.7s | Stage: 2 | Success:  0.0% | Distance: 0.2504
+Step:   45800 | Time: 10912.9s | Stage: 2 | Success:  0.0% | Distance: 0.2761
+Step:   45900 | Time: 10940.1s | Stage: 2 | Success:  0.0% | Distance: 0.2513
+Step:   46000 | Time: 10965.9s | Stage: 2 | Success:  0.0% | Distance: 0.2523
+Step:   46100 | Time: 10992.6s | Stage: 2 | Success:  0.0% | Distance: 0.2667
+Step:   46200 | Time: 11019.7s | Stage: 2 | Success:  0.0% | Distance: 0.2839
+Step:   46300 | Time: 11044.1s | Stage: 2 | Success:  0.0% | Distance: 0.2833
+Step:   46400 | Time: 11070.9s | Stage: 2 | Success:  0.0% | Distance: 0.2814
+Step:   46500 | Time: 11097.4s | Stage: 2 | Success:  0.0% | Distance: 0.2594
+Step:   46600 | Time: 11122.8s | Stage: 2 | Success:  0.0% | Distance: 0.3016
+Step:   46700 | Time: 11150.2s | Stage: 2 | Success:  0.0% | Distance: 0.2883
+Step:   46800 | Time: 11177.1s | Stage: 2 | Success:  0.0% | Distance: 0.2400
+Step:   46900 | Time: 11201.9s | Stage: 2 | Success:  0.0% | Distance: 0.3072
+Step:   47000 | Time: 11228.8s | Stage: 2 | Success:  0.0% | Distance: 0.2930
+Step:   47100 | Time: 11255.2s | Stage: 2 | Success:  0.0% | Distance: 0.3123
+Step:   47200 | Time: 11279.9s | Stage: 2 | Success:  0.0% | Distance: 0.2630
+Step:   47300 | Time: 11306.8s | Stage: 2 | Success:  0.0% | Distance: 0.2789
+Step:   47400 | Time: 11332.9s | Stage: 2 | Success:  0.0% | Distance: 0.2356
+Step:   47500 | Time: 11357.8s | Stage: 2 | Success:  0.0% | Distance: 0.2915
+Step:   47600 | Time: 11382.9s | Stage: 2 | Success:  0.0% | Distance: 0.2528
+Step:   47700 | Time: 11408.5s | Stage: 2 | Success:  0.0% | Distance: 0.2889
+Step:   47800 | Time: 11433.6s | Stage: 2 | Success:  0.0% | Distance: 0.2687
+Step:   47900 | Time: 11459.9s | Stage: 2 | Success:  0.0% | Distance: 0.2740
+Step:   48000 | Time: 11486.1s | Stage: 2 | Success:  0.0% | Distance: 0.2640
+Step:   48100 | Time: 11509.4s | Stage: 2 | Success:  0.0% | Distance: 0.2725
+Step:   48200 | Time: 11535.6s | Stage: 2 | Success:  0.0% | Distance: 0.2685
+Step:   48300 | Time: 11560.4s | Stage: 2 | Success:  0.0% | Distance: 0.2802
+Step:   48400 | Time: 11584.8s | Stage: 2 | Success:  0.0% | Distance: 0.2963
+Step:   48500 | Time: 11610.7s | Stage: 2 | Success:  0.0% | Distance: 0.2942
+Step:   48600 | Time: 11636.1s | Stage: 2 | Success:  0.0% | Distance: 0.2998
+Step:   48700 | Time: 11661.7s | Stage: 2 | Success:  0.0% | Distance: 0.2599
+Step:   48800 | Time: 11687.2s | Stage: 2 | Success:  0.0% | Distance: 0.2519
+Step:   48900 | Time: 11710.9s | Stage: 2 | Success:  0.0% | Distance: 0.3240
+Step:   49000 | Time: 11737.2s | Stage: 2 | Success:  0.0% | Distance: 0.2673
+Step:   49100 | Time: 11763.9s | Stage: 2 | Success:  0.0% | Distance: 0.2461
+Step:   49200 | Time: 11790.5s | Stage: 2 | Success:  0.0% | Distance: 0.2464
+Step:   49300 | Time: 11815.5s | Stage: 2 | Success:  0.0% | Distance: 0.2276
+Step:   49400 | Time: 11841.8s | Stage: 2 | Success:  0.0% | Distance: 0.2403
+Step:   49500 | Time: 11869.6s | Stage: 2 | Success:  0.0% | Distance: 0.2630
+Step:   49600 | Time: 11895.0s | Stage: 2 | Success:  0.0% | Distance: 0.2914
+Step:   49700 | Time: 11919.3s | Stage: 2 | Success:  0.0% | Distance: 0.2825
+Step:   49800 | Time: 11945.7s | Stage: 2 | Success:  0.0% | Distance: 0.2745
+Step:   49900 | Time: 11969.3s | Stage: 2 | Success:  0.0% | Distance: 0.2606
+Step:   50000 | Time: 11993.7s | Stage: 2 | Success:  0.0% | Distance: 0.2806
+Step:   50100 | Time: 12019.7s | Stage: 2 | Success:  0.0% | Distance: 0.2626
+Step:   50200 | Time: 12044.2s | Stage: 2 | Success:  0.0% | Distance: 0.2768
+Step:   50300 | Time: 12070.4s | Stage: 2 | Success:  0.0% | Distance: 0.2827
+Step:   50400 | Time: 12096.1s | Stage: 2 | Success:  0.0% | Distance: 0.3040
+Step:   50500 | Time: 12122.4s | Stage: 2 | Success:  0.0% | Distance: 0.2867
+Step:   50600 | Time: 12145.0s | Stage: 2 | Success:  0.0% | Distance: 0.2742
+Step:   50700 | Time: 12165.9s | Stage: 2 | Success:  0.0% | Distance: 0.2461
+Step:   50800 | Time: 12191.6s | Stage: 2 | Success:  0.0% | Distance: 0.2428
+Step:   50900 | Time: 12216.9s | Stage: 2 | Success:  0.0% | Distance: 0.2596
+Step:   51000 | Time: 12236.9s | Stage: 2 | Success:  0.0% | Distance: 0.2514
+Step:   51100 | Time: 12259.1s | Stage: 2 | Success:  0.0% | Distance: 0.2623
+Step:   51200 | Time: 12280.1s | Stage: 2 | Success:  0.0% | Distance: 0.2810
+Step:   51300 | Time: 12300.5s | Stage: 2 | Success:  0.0% | Distance: 0.2562
+Step:   51400 | Time: 12321.7s | Stage: 2 | Success:  0.0% | Distance: 0.2117
+Step:   51500 | Time: 12339.9s | Stage: 2 | Success:  0.0% | Distance: 0.3287
+Step:   51600 | Time: 12362.1s | Stage: 2 | Success:  0.0% | Distance: 0.2940
+Step:   51700 | Time: 12387.8s | Stage: 2 | Success:  0.0% | Distance: 0.2535
+Step:   51800 | Time: 12412.8s | Stage: 2 | Success:  0.0% | Distance: 0.2490
+Step:   51900 | Time: 12438.8s | Stage: 2 | Success:  0.0% | Distance: 0.2435
+Step:   52000 | Time: 12464.0s | Stage: 2 | Success:  0.0% | Distance: 0.2476
+Step:   52100 | Time: 12491.5s | Stage: 2 | Success:  0.0% | Distance: 0.2222
+Step:   52200 | Time: 12519.1s | Stage: 2 | Success:  0.0% | Distance: 0.2567
+Step:   52300 | Time: 12539.8s | Stage: 2 | Success:  0.0% | Distance: 0.4085
+Step:   52400 | Time: 12556.9s | Stage: 2 | Success:  0.0% | Distance: 0.2491
+Step:   52500 | Time: 12576.9s | Stage: 2 | Success:  0.0% | Distance: 0.2183
+Step:   52600 | Time: 12595.0s | Stage: 2 | Success:  0.0% | Distance: 0.2143
+Step:   52700 | Time: 12609.8s | Stage: 2 | Success:  0.0% | Distance: 0.2085
+Step:   52800 | Time: 12625.7s | Stage: 2 | Success:  0.0% | Distance: 0.2066
+Step:   52900 | Time: 12646.9s | Stage: 2 | Success:  0.0% | Distance: 0.4622
+Step:   53000 | Time: 12664.3s | Stage: 2 | Success:  0.0% | Distance: 0.2087
+Step:   53100 | Time: 12684.9s | Stage: 2 | Success:  0.0% | Distance: 0.2460
+Step:   53200 | Time: 12708.2s | Stage: 2 | Success:  0.0% | Distance: 0.2580
+Step:   53300 | Time: 12733.0s | Stage: 2 | Success:  0.0% | Distance: 0.3107
+Step:   53400 | Time: 12759.6s | Stage: 2 | Success:  0.0% | Distance: 0.2630
+Step:   53500 | Time: 12779.8s | Stage: 2 | Success:  0.0% | Distance: 0.4542
+Step:   53600 | Time: 12800.4s | Stage: 2 | Success:  0.0% | Distance: 0.4439
+Step:   53700 | Time: 12822.9s | Stage: 2 | Success:  0.0% | Distance: 0.4255
+Step:   53800 | Time: 12843.3s | Stage: 2 | Success:  0.0% | Distance: 0.3764
+Step:   53900 | Time: 12864.3s | Stage: 2 | Success:  0.0% | Distance: 0.3945
+Step:   54000 | Time: 12886.0s | Stage: 2 | Success:  0.0% | Distance: 0.3552
+Step:   54100 | Time: 12907.7s | Stage: 2 | Success:  0.0% | Distance: 0.4328
+Step:   54200 | Time: 12930.3s | Stage: 2 | Success:  0.0% | Distance: 0.2889
+Step:   54300 | Time: 12953.9s | Stage: 2 | Success:  0.0% | Distance: 0.4290
+Step:   54400 | Time: 12975.5s | Stage: 2 | Success:  0.0% | Distance: 0.4233
+Step:   54500 | Time: 13000.3s | Stage: 2 | Success:  0.0% | Distance: 0.2417
+Step:   54600 | Time: 13024.4s | Stage: 2 | Success:  0.0% | Distance: 0.2379
+Step:   54700 | Time: 13047.1s | Stage: 2 | Success:  0.0% | Distance: 0.5119
+Step:   54800 | Time: 13068.7s | Stage: 2 | Success:  0.0% | Distance: 0.4429
+Step:   54900 | Time: 13093.3s | Stage: 2 | Success:  0.0% | Distance: 0.4397
+Step:   55000 | Time: 13115.3s | Stage: 2 | Success:  0.0% | Distance: 0.3739
+Step:   55100 | Time: 13139.2s | Stage: 2 | Success:  0.0% | Distance: 0.3028
+Step:   55200 | Time: 13161.4s | Stage: 2 | Success:  0.0% | Distance: 0.2508
+Step:   55300 | Time: 13184.0s | Stage: 2 | Success:  0.0% | Distance: 0.3283
+Step:   55400 | Time: 13205.2s | Stage: 2 | Success:  0.0% | Distance: 0.3349
+Step:   55500 | Time: 13227.2s | Stage: 2 | Success:  0.0% | Distance: 0.4826
+Step:   55600 | Time: 13248.4s | Stage: 2 | Success:  0.0% | Distance: 0.4821
+Step:   55700 | Time: 13271.0s | Stage: 2 | Success:  0.0% | Distance: 0.4028
+Step:   55800 | Time: 13293.6s | Stage: 2 | Success:  0.0% | Distance: 0.4344
+Step:   55900 | Time: 13315.9s | Stage: 2 | Success:  0.0% | Distance: 0.3255
+Step:   56000 | Time: 13338.8s | Stage: 2 | Success:  0.0% | Distance: 0.3013
+Step:   56100 | Time: 13361.5s | Stage: 2 | Success:  0.0% | Distance: 0.3902
+Step:   56200 | Time: 13383.7s | Stage: 2 | Success:  0.0% | Distance: 0.4134
+Step:   56300 | Time: 13404.9s | Stage: 2 | Success:  0.0% | Distance: 0.4547
+Step:   56400 | Time: 13427.0s | Stage: 2 | Success:  0.0% | Distance: 0.4066
+Step:   56500 | Time: 13449.4s | Stage: 2 | Success:  0.0% | Distance: 0.3493
+Step:   56600 | Time: 13472.3s | Stage: 2 | Success:  0.0% | Distance: 0.3611
+Step:   56700 | Time: 13495.1s | Stage: 2 | Success:  0.0% | Distance: 0.3906
+Step:   56800 | Time: 13518.2s | Stage: 2 | Success:  0.0% | Distance: 0.3015
+Step:   56900 | Time: 13541.9s | Stage: 2 | Success:  0.0% | Distance: 0.3101
+Step:   57000 | Time: 13564.3s | Stage: 2 | Success:  0.0% | Distance: 0.4170
+Step:   57100 | Time: 13585.4s | Stage: 2 | Success:  0.0% | Distance: 0.4192
+Step:   57200 | Time: 13608.6s | Stage: 2 | Success:  0.0% | Distance: 0.3492
+Step:   57300 | Time: 13631.8s | Stage: 2 | Success:  0.0% | Distance: 0.4079
+Step:   57400 | Time: 13656.2s | Stage: 2 | Success:  0.0% | Distance: 0.4306
+Step:   57500 | Time: 13679.1s | Stage: 2 | Success:  0.0% | Distance: 0.4193
+Step:   57600 | Time: 13702.6s | Stage: 2 | Success:  0.0% | Distance: 0.3403
+Step:   57700 | Time: 13725.4s | Stage: 2 | Success:  0.0% | Distance: 0.3009
+Step:   57800 | Time: 13748.3s | Stage: 2 | Success:  0.0% | Distance: 0.3450
+Step:   57900 | Time: 13771.2s | Stage: 2 | Success:  0.0% | Distance: 0.2051
+Step:   58000 | Time: 13795.7s | Stage: 2 | Success:  0.0% | Distance: 0.2812
+Step:   58100 | Time: 13819.1s | Stage: 2 | Success:  0.0% | Distance: 0.3846
+Step:   58200 | Time: 13841.4s | Stage: 2 | Success:  0.0% | Distance: 0.3867
+Step:   58300 | Time: 13864.7s | Stage: 2 | Success:  0.0% | Distance: 0.3565
+Step:   58400 | Time: 13886.5s | Stage: 2 | Success:  0.0% | Distance: 0.3676
+Step:   58500 | Time: 13910.5s | Stage: 2 | Success:  0.0% | Distance: 0.2581
+Step:   58600 | Time: 13933.7s | Stage: 2 | Success:  0.0% | Distance: 0.3352
+Step:   58700 | Time: 13956.6s | Stage: 2 | Success:  0.0% | Distance: 0.4634
+Step:   58800 | Time: 13979.1s | Stage: 2 | Success:  0.0% | Distance: 0.3831
+Step:   58900 | Time: 14003.1s | Stage: 2 | Success:  0.0% | Distance: 0.3336
+Step:   59000 | Time: 14026.3s | Stage: 2 | Success:  0.0% | Distance: 0.3619
+Step:   59100 | Time: 14050.4s | Stage: 2 | Success:  0.0% | Distance: 0.4250
+Step:   59200 | Time: 14072.3s | Stage: 2 | Success:  0.0% | Distance: 0.3888
+Step:   59300 | Time: 14094.1s | Stage: 2 | Success:  0.0% | Distance: 0.4241
+Step:   59400 | Time: 14118.1s | Stage: 2 | Success:  0.0% | Distance: 0.4507
+Step:   59500 | Time: 14141.2s | Stage: 2 | Success:  0.0% | Distance: 0.3632
+Step:   59600 | Time: 14163.9s | Stage: 2 | Success:  0.0% | Distance: 0.4496
+Step:   59700 | Time: 14187.8s | Stage: 2 | Success:  0.0% | Distance: 0.3514
+Step:   59800 | Time: 14210.5s | Stage: 2 | Success:  0.0% | Distance: 0.3859
+Step:   59900 | Time: 14232.8s | Stage: 2 | Success:  0.0% | Distance: 0.3307
+Stage 2 | Episode 200/350 | Success: 0.00% (target: 65%) | Progress: 0%
+Step:   60000 | Time: 14255.9s | Stage: 2 | Success:  0.0% | Distance: 0.3649
+Step:   60100 | Time: 14277.4s | Stage: 2 | Success:  0.0% | Distance: 0.3772
+Step:   60200 | Time: 14299.5s | Stage: 2 | Success:  0.0% | Distance: 0.4692
+Step:   60300 | Time: 14324.0s | Stage: 2 | Success:  0.0% | Distance: 0.3944
+Step:   60400 | Time: 14347.2s | Stage: 2 | Success:  0.0% | Distance: 0.2605
+Step:   60500 | Time: 14370.0s | Stage: 2 | Success:  0.0% | Distance: 0.4279
+Step:   60600 | Time: 14394.1s | Stage: 2 | Success:  0.0% | Distance: 0.3603
+-----------------------------------
+| curriculum/          |          |
+|    stage             | 2        |
+|    success_rate      | 0        |
+| env/                 |          |
+|    alignment         | 0.749    |
+|    cube_visible      | 1        |
+|    distance_to_cube  | 0.36     |
+| reward/              |          |
+|    alignment_reward  | 0        |
+|    approach_rate     | 0        |
+|    blind_approach    | False    |
+|    collision_penalty | 0        |
+|    distance_reward   | -0.13    |
+|    recovery_bonus    | 0        |
+|    total_reward      | 9.87     |
+|    visibility_reward | 10       |
+| rollout/             |          |
+|    ep_len_mean       | 300      |
+|    ep_rew_mean       | 2.67e+03 |
+| time/                |          |
+|    episodes          | 700      |
+|    fps               | 4        |
+|    time_elapsed      | 14394    |
+|    total_timesteps   | 210600   |
+| train/               |          |
+|    actor_loss        | -941     |
+|    critic_loss       | 125      |
+|    ent_coef          | 0.854    |
+|    ent_coef_loss     | -0.152   |
+|    learning_rate     | 0.0003   |
+|    n_updates         | 210497   |
+-----------------------------------
+Step:   60700 | Time: 14417.3s | Stage: 2 | Success:  0.0% | Distance: 0.4135
+Step:   60800 | Time: 14440.1s | Stage: 2 | Success:  0.0% | Distance: 0.3367
+Step:   60900 | Time: 14462.8s | Stage: 2 | Success:  0.0% | Distance: 0.3530
+Step:   61000 | Time: 14485.7s | Stage: 2 | Success:  0.0% | Distance: 0.2601
+Step:   61100 | Time: 14509.6s | Stage: 2 | Success:  0.0% | Distance: 0.3194
+Step:   61200 | Time: 14533.5s | Stage: 2 | Success:  0.0% | Distance: 0.2992
+Step:   61300 | Time: 14556.2s | Stage: 2 | Success:  0.0% | Distance: 0.4535
+Step:   61400 | Time: 14579.6s | Stage: 2 | Success:  0.0% | Distance: 0.2864
+Step:   61500 | Time: 14602.4s | Stage: 2 | Success:  0.0% | Distance: 0.4298
+Step:   61600 | Time: 14624.9s | Stage: 2 | Success:  0.0% | Distance: 0.3406
+Step:   61700 | Time: 14647.4s | Stage: 2 | Success:  0.0% | Distance: 0.3448
+Step:   61800 | Time: 14671.0s | Stage: 2 | Success:  0.0% | Distance: 0.4038
+Step:   61900 | Time: 14693.0s | Stage: 2 | Success:  0.0% | Distance: 0.3872
+Step:   62000 | Time: 14716.7s | Stage: 2 | Success:  0.0% | Distance: 0.3542
+Step:   62100 | Time: 14738.2s | Stage: 2 | Success:  0.0% | Distance: 0.3993
+Step:   62200 | Time: 14760.0s | Stage: 2 | Success:  0.0% | Distance: 0.2445
+Step:   62300 | Time: 14782.3s | Stage: 2 | Success:  0.0% | Distance: 0.4125
+Step:   62400 | Time: 14805.1s | Stage: 2 | Success:  0.0% | Distance: 0.3662
+Step:   62500 | Time: 14825.8s | Stage: 2 | Success:  0.0% | Distance: 0.3714
+Step:   62600 | Time: 14845.3s | Stage: 2 | Success:  0.0% | Distance: 0.3908
+Step:   62700 | Time: 14864.0s | Stage: 2 | Success:  0.0% | Distance: 0.3987
+Step:   62800 | Time: 14884.4s | Stage: 2 | Success:  0.0% | Distance: 0.3550
+Step:   62900 | Time: 14904.4s | Stage: 2 | Success:  0.0% | Distance: 0.3679
+Step:   63000 | Time: 14924.8s | Stage: 2 | Success:  0.0% | Distance: 0.3898
+Step:   63100 | Time: 14946.0s | Stage: 2 | Success:  0.0% | Distance: 0.4005
+Step:   63200 | Time: 14964.2s | Stage: 2 | Success:  0.0% | Distance: 0.4173
+Step:   63300 | Time: 14983.7s | Stage: 2 | Success:  0.0% | Distance: 0.3973
+Step:   63400 | Time: 15003.4s | Stage: 2 | Success:  0.0% | Distance: 0.4321
+Step:   63500 | Time: 15021.2s | Stage: 2 | Success:  0.0% | Distance: 0.4206
+Step:   63600 | Time: 15038.8s | Stage: 2 | Success:  0.0% | Distance: 0.4235
+Step:   63700 | Time: 15055.6s | Stage: 2 | Success:  0.0% | Distance: 0.4169
+Step:   63800 | Time: 15070.3s | Stage: 2 | Success:  0.0% | Distance: 0.4210
+Step:   63900 | Time: 15085.5s | Stage: 2 | Success:  0.0% | Distance: 0.4269
+Step:   64000 | Time: 15104.7s | Stage: 2 | Success:  0.0% | Distance: 0.3923
+Step:   64100 | Time: 15122.7s | Stage: 2 | Success:  0.0% | Distance: 0.3899
+Step:   64200 | Time: 15140.3s | Stage: 2 | Success:  0.0% | Distance: 0.3850
+Step:   64300 | Time: 15159.5s | Stage: 2 | Success:  0.0% | Distance: 0.4445
+Step:   64400 | Time: 15174.3s | Stage: 2 | Success:  0.0% | Distance: 0.4377
+Step:   64500 | Time: 15188.2s | Stage: 2 | Success:  0.0% | Distance: 0.4380
+Step:   64600 | Time: 15207.6s | Stage: 2 | Success:  0.0% | Distance: 0.4297
+Step:   64700 | Time: 15223.7s | Stage: 2 | Success:  0.0% | Distance: 0.4304
+Step:   64800 | Time: 15239.1s | Stage: 2 | Success:  0.0% | Distance: 0.4146
+Step:   64900 | Time: 15257.2s | Stage: 2 | Success:  0.0% | Distance: 0.4077
+Step:   65000 | Time: 15272.1s | Stage: 2 | Success:  0.0% | Distance: 0.3983
+Step:   65100 | Time: 15287.2s | Stage: 2 | Success:  0.0% | Distance: 0.3996
+Step:   65200 | Time: 15306.1s | Stage: 2 | Success:  0.0% | Distance: 0.3651
+Step:   65300 | Time: 15322.5s | Stage: 2 | Success:  0.0% | Distance: 0.4012
+Step:   65400 | Time: 15338.7s | Stage: 2 | Success:  0.0% | Distance: 0.3940
+Step:   65500 | Time: 15358.6s | Stage: 2 | Success:  0.0% | Distance: 0.3774
+Step:   65600 | Time: 15376.5s | Stage: 2 | Success:  0.0% | Distance: 0.3750
+Step:   65700 | Time: 15395.0s | Stage: 2 | Success:  0.0% | Distance: 0.3689
+Step:   65800 | Time: 15416.0s | Stage: 2 | Success:  0.0% | Distance: 0.3919
+Step:   65900 | Time: 15435.7s | Stage: 2 | Success:  0.0% | Distance: 0.4074
+Step:   66000 | Time: 15455.8s | Stage: 2 | Success:  0.0% | Distance: 0.4047
+Step:   66100 | Time: 15476.3s | Stage: 2 | Success:  0.0% | Distance: 0.4105
+Step:   66200 | Time: 15496.9s | Stage: 2 | Success:  0.0% | Distance: 0.4050
+Step:   66300 | Time: 15517.3s | Stage: 2 | Success:  0.0% | Distance: 0.4113
+Step:   66400 | Time: 15538.1s | Stage: 2 | Success:  0.0% | Distance: 0.3967
+Step:   66500 | Time: 15557.6s | Stage: 2 | Success:  0.0% | Distance: 0.3822
+Step:   66600 | Time: 15578.6s | Stage: 2 | Success:  0.0% | Distance: 0.3984
+Step:   66700 | Time: 15597.9s | Stage: 2 | Success:  0.0% | Distance: 0.3855
+Step:   66800 | Time: 15618.8s | Stage: 2 | Success:  0.0% | Distance: 0.3820
+Step:   66900 | Time: 15639.3s | Stage: 2 | Success:  0.0% | Distance: 0.3662
+Step:   67000 | Time: 15658.5s | Stage: 2 | Success:  0.0% | Distance: 0.3925
+Step:   67100 | Time: 15679.6s | Stage: 2 | Success:  0.0% | Distance: 0.3658
+Step:   67200 | Time: 15701.8s | Stage: 2 | Success:  0.0% | Distance: 0.3589
+Step:   67300 | Time: 15723.0s | Stage: 2 | Success:  0.0% | Distance: 0.3716
+Step:   67400 | Time: 15743.7s | Stage: 2 | Success:  0.0% | Distance: 0.3780
+Step:   67500 | Time: 15764.1s | Stage: 2 | Success:  0.0% | Distance: 0.3790
+Step:   67600 | Time: 15785.0s | Stage: 2 | Success:  0.0% | Distance: 0.3855
+Step:   67700 | Time: 15806.6s | Stage: 2 | Success:  0.0% | Distance: 0.3857
+Step:   67800 | Time: 15828.7s | Stage: 2 | Success:  0.0% | Distance: 0.3643
+Step:   67900 | Time: 15849.1s | Stage: 2 | Success:  0.0% | Distance: 0.3745
+Step:   68000 | Time: 15870.9s | Stage: 2 | Success:  0.0% | Distance: 0.3733
+Step:   68100 | Time: 15891.3s | Stage: 2 | Success:  0.0% | Distance: 0.3804
+Step:   68200 | Time: 15910.9s | Stage: 2 | Success:  0.0% | Distance: 0.3711
+Step:   68300 | Time: 15931.8s | Stage: 2 | Success:  0.0% | Distance: 0.4005
+Step:   68400 | Time: 15953.1s | Stage: 2 | Success:  0.0% | Distance: 0.3951
+Step:   68500 | Time: 15975.6s | Stage: 2 | Success:  0.0% | Distance: 0.2818
+Step:   68600 | Time: 15997.4s | Stage: 2 | Success:  0.0% | Distance: 0.2792
+Step:   68700 | Time: 16019.3s | Stage: 2 | Success:  0.0% | Distance: 0.2792
+Step:   68800 | Time: 16038.3s | Stage: 2 | Success:  0.0% | Distance: 0.3595
+Step:   68900 | Time: 16059.5s | Stage: 2 | Success:  0.0% | Distance: 0.2873
+Step:   69000 | Time: 16081.5s | Stage: 2 | Success:  0.0% | Distance: 0.3186
+Step:   69100 | Time: 16102.1s | Stage: 2 | Success:  0.0% | Distance: 0.3719
+Step:   69200 | Time: 16121.4s | Stage: 2 | Success:  0.0% | Distance: 0.3866
+Step:   69300 | Time: 16141.9s | Stage: 2 | Success:  0.0% | Distance: 0.3773
+Step:   69400 | Time: 16161.8s | Stage: 2 | Success:  0.0% | Distance: 0.2934
+Step:   69500 | Time: 16186.0s | Stage: 2 | Success:  0.0% | Distance: 0.4139
+Step:   69600 | Time: 16207.8s | Stage: 2 | Success:  0.0% | Distance: 0.3749
+Step:   69700 | Time: 16228.0s | Stage: 2 | Success:  0.0% | Distance: 0.4082
+Step:   69800 | Time: 16249.5s | Stage: 2 | Success:  0.0% | Distance: 0.3949
+Step:   69900 | Time: 16269.8s | Stage: 2 | Success:  0.0% | Distance: 0.4076
+Step:   70000 | Time: 16290.4s | Stage: 2 | Success:  0.0% | Distance: 0.2865
+Step:   70100 | Time: 16313.7s | Stage: 2 | Success:  0.0% | Distance: 0.2154
+Step:   70200 | Time: 16335.8s | Stage: 2 | Success:  0.0% | Distance: 0.2559
+Step:   70300 | Time: 16354.2s | Stage: 2 | Success:  0.0% | Distance: 0.3907
+Step:   70400 | Time: 16373.0s | Stage: 2 | Success:  0.0% | Distance: 0.3858
+Step:   70500 | Time: 16392.5s | Stage: 2 | Success:  0.0% | Distance: 0.3882
+Step:   70600 | Time: 16416.1s | Stage: 2 | Success:  0.0% | Distance: 0.3038
+Step:   70700 | Time: 16439.2s | Stage: 2 | Success:  0.0% | Distance: 0.2802
+Step:   70800 | Time: 16462.3s | Stage: 2 | Success:  0.0% | Distance: 0.3119
+Step:   70900 | Time: 16484.6s | Stage: 2 | Success:  0.0% | Distance: 0.3021
+Step:   71000 | Time: 16507.2s | Stage: 2 | Success:  0.0% | Distance: 0.2709
+Step:   71100 | Time: 16530.8s | Stage: 2 | Success:  0.0% | Distance: 0.2696
+Step:   71200 | Time: 16550.7s | Stage: 2 | Success:  0.0% | Distance: 0.4123
+Step:   71300 | Time: 16571.2s | Stage: 2 | Success:  0.0% | Distance: 0.4059
+Step:   71400 | Time: 16591.8s | Stage: 2 | Success:  0.0% | Distance: 0.3810
+Step:   71500 | Time: 16611.3s | Stage: 2 | Success:  0.0% | Distance: 0.3629
+Step:   71600 | Time: 16630.2s | Stage: 2 | Success:  0.0% | Distance: 0.3916
+Step:   71700 | Time: 16653.5s | Stage: 2 | Success:  0.0% | Distance: 0.2182
+Step:   71800 | Time: 16676.2s | Stage: 2 | Success:  0.0% | Distance: 0.3759
+Step:   71900 | Time: 16699.4s | Stage: 2 | Success:  0.0% | Distance: 0.2602
+Step:   72000 | Time: 16721.0s | Stage: 2 | Success:  0.0% | Distance: 0.2709
+Step:   72100 | Time: 16743.0s | Stage: 2 | Success:  0.0% | Distance: 0.3457
+Step:   72200 | Time: 16763.4s | Stage: 2 | Success:  0.0% | Distance: 0.3794
+Step:   72300 | Time: 16781.1s | Stage: 2 | Success:  0.0% | Distance: 0.3550
+Step:   72400 | Time: 16801.2s | Stage: 2 | Success:  0.0% | Distance: 0.3523
+Step:   72500 | Time: 16822.4s | Stage: 2 | Success:  0.0% | Distance: 0.2803
+Step:   72600 | Time: 16842.0s | Stage: 2 | Success:  0.0% | Distance: 0.2596
+Step:   72700 | Time: 16863.6s | Stage: 2 | Success:  0.0% | Distance: 0.3421
+Step:   72800 | Time: 16885.0s | Stage: 2 | Success:  0.0% | Distance: 0.3670
+Step:   72900 | Time: 16904.7s | Stage: 2 | Success:  0.0% | Distance: 0.3449
+Step:   73000 | Time: 16927.3s | Stage: 2 | Success:  0.0% | Distance: 0.3401
+Step:   73100 | Time: 16945.8s | Stage: 2 | Success:  0.0% | Distance: 0.3615
+Step:   73200 | Time: 16970.4s | Stage: 2 | Success:  0.0% | Distance: 0.3671
+Step:   73300 | Time: 16994.6s | Stage: 2 | Success:  0.0% | Distance: 0.3401
+Step:   73400 | Time: 17019.7s | Stage: 2 | Success:  0.0% | Distance: 0.3293
+Step:   73500 | Time: 17039.1s | Stage: 2 | Success:  0.0% | Distance: 0.2828
+Step:   73600 | Time: 17062.2s | Stage: 2 | Success:  0.0% | Distance: 0.3807
+Step:   73700 | Time: 17088.0s | Stage: 2 | Success:  0.0% | Distance: 0.3561
+Step:   73800 | Time: 17113.7s | Stage: 2 | Success:  0.0% | Distance: 0.3795
+Step:   73900 | Time: 17137.0s | Stage: 2 | Success:  0.0% | Distance: 0.3496
+Step:   74000 | Time: 17163.7s | Stage: 2 | Success:  0.0% | Distance: 0.3751
+Step:   74100 | Time: 17189.8s | Stage: 2 | Success:  0.0% | Distance: 0.2872
+Step:   74200 | Time: 17214.6s | Stage: 2 | Success:  0.0% | Distance: 0.3113
+Step:   74300 | Time: 17239.1s | Stage: 2 | Success:  0.0% | Distance: 0.2574
+Step:   74400 | Time: 17261.9s | Stage: 2 | Success:  0.0% | Distance: 0.2859
+Step:   74500 | Time: 17285.2s | Stage: 2 | Success:  0.0% | Distance: 0.2614
+Step:   74600 | Time: 17307.0s | Stage: 2 | Success:  0.0% | Distance: 0.2817
+Step:   74700 | Time: 17329.0s | Stage: 2 | Success:  0.0% | Distance: 0.2703
+Step:   74800 | Time: 17353.6s | Stage: 2 | Success:  0.0% | Distance: 0.3251
+Step:   74900 | Time: 17376.9s | Stage: 2 | Success:  0.0% | Distance: 0.3748
+Step:   75000 | Time: 17402.9s | Stage: 2 | Success:  0.0% | Distance: 0.3358
+Step:   75100 | Time: 17427.4s | Stage: 2 | Success:  0.0% | Distance: 0.3346
+Step:   75200 | Time: 17452.7s | Stage: 2 | Success:  0.0% | Distance: 0.2977
+Step:   75300 | Time: 17479.6s | Stage: 2 | Success:  0.0% | Distance: 0.3202
+Step:   75400 | Time: 17503.6s | Stage: 2 | Success:  0.0% | Distance: 0.3017
+Step:   75500 | Time: 17523.9s | Stage: 2 | Success:  0.0% | Distance: 0.3979
+Step:   75600 | Time: 17537.8s | Stage: 2 | Success:  0.0% | Distance: 0.4385
+Step:   75700 | Time: 17560.5s | Stage: 2 | Success:  0.0% | Distance: 0.2850
+Step:   75800 | Time: 17576.4s | Stage: 2 | Success:  0.0% | Distance: 0.4899
+Step:   75900 | Time: 17592.5s | Stage: 2 | Success:  0.0% | Distance: 0.4912
+Step:   76000 | Time: 17616.7s | Stage: 2 | Success:  0.0% | Distance: 0.2612
+Step:   76100 | Time: 17634.9s | Stage: 2 | Success:  0.0% | Distance: 0.4366
+Step:   76200 | Time: 17654.5s | Stage: 2 | Success:  0.0% | Distance: 0.4194
+Step:   76300 | Time: 17675.1s | Stage: 2 | Success:  0.0% | Distance: 0.3605
+Step:   76400 | Time: 17697.8s | Stage: 2 | Success:  0.0% | Distance: 0.4674
+Step:   76500 | Time: 17721.8s | Stage: 2 | Success:  0.0% | Distance: 0.3389
+Step:   76600 | Time: 17745.1s | Stage: 2 | Success:  0.0% | Distance: 0.2775
+Step:   76700 | Time: 17766.9s | Stage: 2 | Success:  0.0% | Distance: 0.3110
+Step:   76800 | Time: 17792.0s | Stage: 2 | Success:  0.0% | Distance: 0.2299
+Step:   76900 | Time: 17813.1s | Stage: 2 | Success:  0.0% | Distance: 0.3203
+Step:   77000 | Time: 17838.2s | Stage: 2 | Success:  0.0% | Distance: 0.2252
+Step:   77100 | Time: 17858.7s | Stage: 2 | Success:  0.0% | Distance: 0.2655
+Step:   77200 | Time: 17881.3s | Stage: 2 | Success:  0.0% | Distance: 0.3664
+Step:   77300 | Time: 17904.6s | Stage: 2 | Success:  0.0% | Distance: 0.3037
+Step:   77400 | Time: 17927.1s | Stage: 2 | Success:  0.0% | Distance: 0.2194
+Step:   77500 | Time: 17947.3s | Stage: 2 | Success:  0.0% | Distance: 0.4803
+Step:   77600 | Time: 17966.7s | Stage: 2 | Success:  0.0% | Distance: 0.4503
+Step:   77700 | Time: 17990.0s | Stage: 2 | Success:  0.0% | Distance: 0.3376
+Step:   77800 | Time: 18010.0s | Stage: 2 | Success:  0.0% | Distance: 0.4379
+Step:   77900 | Time: 18024.0s | Stage: 2 | Success:  0.0% | Distance: 0.4364
+Step:   78000 | Time: 18042.7s | Stage: 2 | Success:  0.0% | Distance: 0.3521
+Step:   78100 | Time: 18067.6s | Stage: 2 | Success:  0.0% | Distance: 0.2699
+Step:   78200 | Time: 18089.8s | Stage: 2 | Success:  0.0% | Distance: 0.2730
+Step:   78300 | Time: 18110.0s | Stage: 2 | Success:  0.0% | Distance: 0.4090
+Step:   78400 | Time: 18132.2s | Stage: 2 | Success:  0.0% | Distance: 0.3314
+Step:   78500 | Time: 18155.9s | Stage: 2 | Success:  0.0% | Distance: 0.2865
+Step:   78600 | Time: 18177.6s | Stage: 2 | Success:  0.0% | Distance: 0.3200
+Step:   78700 | Time: 18199.4s | Stage: 2 | Success:  0.0% | Distance: 0.3143
+Step:   78800 | Time: 18222.1s | Stage: 2 | Success:  0.0% | Distance: 0.3163
+Step:   78900 | Time: 18245.3s | Stage: 2 | Success:  0.0% | Distance: 0.3197
+Step:   79000 | Time: 18269.7s | Stage: 2 | Success:  0.0% | Distance: 0.2658
+Step:   79100 | Time: 18296.7s | Stage: 2 | Success:  0.0% | Distance: 0.2514
+Step:   79200 | Time: 18320.4s | Stage: 2 | Success:  0.0% | Distance: 0.2739
+Step:   79300 | Time: 18345.4s | Stage: 2 | Success:  0.0% | Distance: 0.3175
+Step:   79400 | Time: 18372.6s | Stage: 2 | Success:  0.0% | Distance: 0.3201
+Step:   79500 | Time: 18398.1s | Stage: 2 | Success:  0.0% | Distance: 0.2806
+Step:   79600 | Time: 18423.4s | Stage: 2 | Success:  0.0% | Distance: 0.3347
+Step:   79700 | Time: 18450.3s | Stage: 2 | Success:  0.0% | Distance: 0.2760
+Step:   79800 | Time: 18478.5s | Stage: 2 | Success:  0.0% | Distance: 0.2844
+Step:   79900 | Time: 18505.6s | Stage: 2 | Success:  0.0% | Distance: 0.2918
+Step:   80000 | Time: 18534.6s | Stage: 2 | Success:  0.0% | Distance: 0.2807
+Step:   80100 | Time: 18562.8s | Stage: 2 | Success:  0.0% | Distance: 0.2938
+Step:   80200 | Time: 18588.0s | Stage: 2 | Success:  0.0% | Distance: 0.3111
+Step:   80300 | Time: 18614.9s | Stage: 2 | Success:  0.0% | Distance: 0.2877
+Step:   80400 | Time: 18642.6s | Stage: 2 | Success:  0.0% | Distance: 0.2757
+Step:   80500 | Time: 18668.5s | Stage: 2 | Success:  0.0% | Distance: 0.3112
+Step:   80600 | Time: 18696.2s | Stage: 2 | Success:  0.0% | Distance: 0.2985
+Step:   80700 | Time: 18723.9s | Stage: 2 | Success:  0.0% | Distance: 0.3014
+Step:   80800 | Time: 18749.7s | Stage: 2 | Success:  0.0% | Distance: 0.2769
+Step:   80900 | Time: 18776.7s | Stage: 2 | Success:  0.0% | Distance: 0.3074
+Step:   81000 | Time: 18804.0s | Stage: 2 | Success:  0.0% | Distance: 0.2470
+Step:   81100 | Time: 18827.6s | Stage: 2 | Success:  0.0% | Distance: 0.3019
+Step:   81200 | Time: 18851.3s | Stage: 2 | Success:  0.0% | Distance: 0.2809
+Step:   81300 | Time: 18877.5s | Stage: 2 | Success:  0.0% | Distance: 0.2873
+Step:   81400 | Time: 18903.7s | Stage: 2 | Success:  0.0% | Distance: 0.3068
+Step:   81500 | Time: 18930.7s | Stage: 2 | Success:  0.0% | Distance: 0.2466
+Step:   81600 | Time: 18956.7s | Stage: 2 | Success:  0.0% | Distance: 0.2831
+Step:   81700 | Time: 18982.7s | Stage: 2 | Success:  0.0% | Distance: 0.3001
+Step:   81800 | Time: 19009.9s | Stage: 2 | Success:  0.0% | Distance: 0.3035
+Step:   81900 | Time: 19037.6s | Stage: 2 | Success:  0.0% | Distance: 0.2952
+Step:   82000 | Time: 19061.7s | Stage: 2 | Success:  0.0% | Distance: 0.2707
+Step:   82100 | Time: 19086.6s | Stage: 2 | Success:  0.0% | Distance: 0.2924
+Step:   82200 | Time: 19112.6s | Stage: 2 | Success:  0.0% | Distance: 0.2970
+Step:   82300 | Time: 19138.6s | Stage: 2 | Success:  0.0% | Distance: 0.2646
+Step:   82400 | Time: 19159.9s | Stage: 2 | Success:  0.0% | Distance: 0.2761
+Step:   82500 | Time: 19185.2s | Stage: 2 | Success:  0.0% | Distance: 0.3104
+Step:   82600 | Time: 19210.4s | Stage: 2 | Success:  0.0% | Distance: 0.2683
+Step:   82700 | Time: 19233.5s | Stage: 2 | Success:  0.0% | Distance: 0.2873
+Step:   82800 | Time: 19258.9s | Stage: 2 | Success:  0.0% | Distance: 0.2851
+Step:   82900 | Time: 19284.2s | Stage: 2 | Success:  0.0% | Distance: 0.3008
+Step:   83000 | Time: 19307.4s | Stage: 2 | Success:  0.0% | Distance: 0.3317
+Step:   83100 | Time: 19334.8s | Stage: 2 | Success:  0.0% | Distance: 0.2790
+Step:   83200 | Time: 19359.5s | Stage: 2 | Success:  0.0% | Distance: 0.3663
+Step:   83300 | Time: 19384.9s | Stage: 2 | Success:  0.0% | Distance: 0.2983
+Step:   83400 | Time: 19411.9s | Stage: 2 | Success:  0.0% | Distance: 0.3089
+Step:   83500 | Time: 19435.3s | Stage: 2 | Success:  0.0% | Distance: 0.2706
+Step:   83600 | Time: 19458.3s | Stage: 2 | Success:  0.0% | Distance: 0.2970
+Step:   83700 | Time: 19482.9s | Stage: 2 | Success:  0.0% | Distance: 0.3126
+Step:   83800 | Time: 19507.2s | Stage: 2 | Success:  0.0% | Distance: 0.3002
+Step:   83900 | Time: 19531.6s | Stage: 2 | Success:  0.0% | Distance: 0.3310
+Step:   84000 | Time: 19558.6s | Stage: 2 | Success:  0.0% | Distance: 0.3183
+Step:   84100 | Time: 19583.2s | Stage: 2 | Success:  0.0% | Distance: 0.3156
+Step:   84200 | Time: 19609.6s | Stage: 2 | Success:  0.0% | Distance: 0.2677
+Step:   84300 | Time: 19633.4s | Stage: 2 | Success:  0.0% | Distance: 0.2860
+Step:   84400 | Time: 19658.5s | Stage: 2 | Success:  0.0% | Distance: 0.3005
+Step:   84500 | Time: 19686.3s | Stage: 2 | Success:  0.0% | Distance: 0.2978
+Step:   84600 | Time: 19713.9s | Stage: 2 | Success:  0.0% | Distance: 0.2976
+Step:   84700 | Time: 19739.2s | Stage: 2 | Success:  0.0% | Distance: 0.2673
+Step:   84800 | Time: 19760.5s | Stage: 2 | Success:  0.0% | Distance: 0.2720
+Step:   84900 | Time: 19785.8s | Stage: 2 | Success:  0.0% | Distance: 0.2998
+Step:   85000 | Time: 19809.9s | Stage: 2 | Success:  0.0% | Distance: 0.2712
+Step:   85100 | Time: 19834.1s | Stage: 2 | Success:  0.0% | Distance: 0.2927
+Step:   85200 | Time: 19859.0s | Stage: 2 | Success:  0.0% | Distance: 0.2921
+Step:   85300 | Time: 19883.8s | Stage: 2 | Success:  0.0% | Distance: 0.2556
+Step:   85400 | Time: 19907.5s | Stage: 2 | Success:  0.0% | Distance: 0.2683
+Step:   85500 | Time: 19931.3s | Stage: 2 | Success:  0.0% | Distance: 0.2781
+Step:   85600 | Time: 19955.1s | Stage: 2 | Success:  0.0% | Distance: 0.3091
+Step:   85700 | Time: 19981.6s | Stage: 2 | Success:  0.0% | Distance: 0.2510
+Step:   85800 | Time: 20007.8s | Stage: 2 | Success:  0.0% | Distance: 0.2614
+Step:   85900 | Time: 20030.4s | Stage: 2 | Success:  0.0% | Distance: 0.2493
+Step:   86000 | Time: 20053.0s | Stage: 2 | Success:  0.0% | Distance: 0.3149
+Step:   86100 | Time: 20079.7s | Stage: 2 | Success:  0.0% | Distance: 0.2608
+Step:   86200 | Time: 20101.5s | Stage: 2 | Success:  0.0% | Distance: 0.3158
+Step:   86300 | Time: 20123.1s | Stage: 2 | Success:  0.0% | Distance: 0.2805
+Step:   86400 | Time: 20149.6s | Stage: 2 | Success:  0.0% | Distance: 0.3449
+Step:   86500 | Time: 20172.5s | Stage: 2 | Success:  0.0% | Distance: 0.3256
+Step:   86600 | Time: 20199.3s | Stage: 2 | Success:  0.0% | Distance: 0.3219
+Step:   86700 | Time: 20225.5s | Stage: 2 | Success:  0.0% | Distance: 0.2950
+Step:   86800 | Time: 20248.3s | Stage: 2 | Success:  0.0% | Distance: 0.3265
+Step:   86900 | Time: 20272.3s | Stage: 2 | Success:  0.0% | Distance: 0.3564
+Step:   87000 | Time: 20295.7s | Stage: 2 | Success:  0.0% | Distance: 0.3476
+Step:   87100 | Time: 20320.1s | Stage: 2 | Success:  0.0% | Distance: 0.3863
+Step:   87200 | Time: 20345.3s | Stage: 2 | Success:  0.0% | Distance: 0.3313
+Step:   87300 | Time: 20370.0s | Stage: 2 | Success:  0.0% | Distance: 0.3318
+Step:   87400 | Time: 20393.7s | Stage: 2 | Success:  0.0% | Distance: 0.2790
+Step:   87500 | Time: 20416.7s | Stage: 2 | Success:  0.0% | Distance: 0.3835
+Step:   87600 | Time: 20443.2s | Stage: 2 | Success:  0.0% | Distance: 0.3174
+Step:   87700 | Time: 20467.5s | Stage: 2 | Success:  0.0% | Distance: 0.3277
+Step:   87800 | Time: 20491.0s | Stage: 2 | Success:  0.0% | Distance: 0.3093
+Step:   87900 | Time: 20513.7s | Stage: 2 | Success:  0.0% | Distance: 0.2881
+Step:   88000 | Time: 20533.6s | Stage: 2 | Success:  0.0% | Distance: 0.3335
+Step:   88100 | Time: 20556.1s | Stage: 2 | Success:  0.0% | Distance: 0.4032
+Step:   88200 | Time: 20578.2s | Stage: 2 | Success:  0.0% | Distance: 0.4279
+Step:   88300 | Time: 20599.8s | Stage: 2 | Success:  0.0% | Distance: 0.1718
+Step:   88400 | Time: 20623.2s | Stage: 2 | Success:  0.0% | Distance: 0.4053
+Step:   88500 | Time: 20645.5s | Stage: 2 | Success:  0.0% | Distance: 0.3520
+Step:   88600 | Time: 20668.2s | Stage: 2 | Success:  0.0% | Distance: 0.3226
+Step:   88700 | Time: 20689.8s | Stage: 2 | Success:  0.0% | Distance: 0.2290
+Step:   88800 | Time: 20708.6s | Stage: 2 | Success:  0.0% | Distance: 0.3000
+Step:   88900 | Time: 20731.6s | Stage: 2 | Success:  0.0% | Distance: 0.3230
+Step:   89000 | Time: 20757.2s | Stage: 2 | Success:  0.0% | Distance: 0.3844
+Step:   89100 | Time: 20781.8s | Stage: 2 | Success:  0.0% | Distance: 0.3698
+Step:   89200 | Time: 20803.5s | Stage: 2 | Success:  0.0% | Distance: 0.2382
+Step:   89300 | Time: 20824.7s | Stage: 2 | Success:  0.0% | Distance: 0.2990
+Step:   89400 | Time: 20847.7s | Stage: 2 | Success:  0.0% | Distance: 0.2851
+Step:   89500 | Time: 20868.8s | Stage: 2 | Success:  0.0% | Distance: 0.2229
+Step:   89600 | Time: 20894.3s | Stage: 2 | Success:  0.0% | Distance: 0.3020
+Step:   89700 | Time: 20920.2s | Stage: 2 | Success:  0.0% | Distance: 0.2496
+Step:   89800 | Time: 20943.6s | Stage: 2 | Success:  0.0% | Distance: 0.3005
+Step:   89900 | Time: 20968.3s | Stage: 2 | Success:  0.0% | Distance: 0.3068
+Stage 2 | Episode 300/350 | Success: 0.00% (target: 65%) | Progress: 0%
+Step:   90000 | Time: 20992.7s | Stage: 2 | Success:  0.0% | Distance: 0.3188
+Step:   90100 | Time: 21015.8s | Stage: 2 | Success:  0.0% | Distance: 0.2525
+Step:   90200 | Time: 21040.5s | Stage: 2 | Success:  0.0% | Distance: 0.2457
+Step:   90300 | Time: 21065.0s | Stage: 2 | Success:  0.0% | Distance: 0.2568
+Step:   90400 | Time: 21087.4s | Stage: 2 | Success:  0.0% | Distance: 0.2790
+Step:   90500 | Time: 21114.3s | Stage: 2 | Success:  0.0% | Distance: 0.3048
+Step:   90600 | Time: 21140.1s | Stage: 2 | Success:  0.0% | Distance: 0.3539
+-----------------------------------
+| curriculum/          |          |
+|    stage             | 2        |
+|    success_rate      | 0        |
+| env/                 |          |
+|    alignment         | 0.753    |
+|    cube_visible      | 1        |
+|    distance_to_cube  | 0.354    |
+| reward/              |          |
+|    alignment_reward  | 0        |
+|    approach_rate     | 0        |
+|    blind_approach    | False    |
+|    collision_penalty | 0        |
+|    distance_reward   | -0.125   |
+|    recovery_bonus    | 0        |
+|    total_reward      | 9.87     |
+|    visibility_reward | 10       |
+| rollout/             |          |
+|    ep_len_mean       | 300      |
+|    ep_rew_mean       | 2.74e+03 |
+| time/                |          |
+|    episodes          | 800      |
+|    fps               | 4        |
+|    time_elapsed      | 21140    |
+|    total_timesteps   | 240600   |
+| train/               |          |
+|    actor_loss        | -888     |
+|    critic_loss       | 3.14e+03 |
+|    ent_coef          | 0.673    |
+|    ent_coef_loss     | 0.0086   |
+|    learning_rate     | 0.0003   |
+|    n_updates         | 240497   |
+-----------------------------------
+Step:   90700 | Time: 21161.9s | Stage: 2 | Success:  0.0% | Distance: 0.3380
+Step:   90800 | Time: 21185.8s | Stage: 2 | Success:  0.0% | Distance: 0.3355
+Step:   90900 | Time: 21208.9s | Stage: 2 | Success:  0.0% | Distance: 0.3842
+Step:   91000 | Time: 21232.4s | Stage: 2 | Success:  0.0% | Distance: 0.3063
+Step:   91100 | Time: 21253.9s | Stage: 2 | Success:  0.0% | Distance: 0.3289
+Step:   91200 | Time: 21278.7s | Stage: 2 | Success:  0.0% | Distance: 0.3614
+Step:   91300 | Time: 21302.1s | Stage: 2 | Success:  0.0% | Distance: 0.3020
+Step:   91400 | Time: 21322.9s | Stage: 2 | Success:  0.0% | Distance: 0.3178
+Step:   91500 | Time: 21346.0s | Stage: 2 | Success:  0.0% | Distance: 0.3325
+Step:   91600 | Time: 21369.1s | Stage: 2 | Success:  0.0% | Distance: 0.2477
+Step:   91700 | Time: 21391.7s | Stage: 2 | Success:  0.0% | Distance: 0.3256
+Step:   91800 | Time: 21412.7s | Stage: 2 | Success:  0.0% | Distance: 0.3122
+Step:   91900 | Time: 21435.6s | Stage: 2 | Success:  0.0% | Distance: 0.3433
+Step:   92000 | Time: 21453.7s | Stage: 2 | Success:  0.0% | Distance: 0.3544
+Step:   92100 | Time: 21471.8s | Stage: 2 | Success:  0.0% | Distance: 0.3359
+Step:   92200 | Time: 21496.2s | Stage: 2 | Success:  0.0% | Distance: 0.2970
+Step:   92300 | Time: 21517.2s | Stage: 2 | Success:  0.0% | Distance: 0.3263
+Step:   92400 | Time: 21536.6s | Stage: 2 | Success:  0.0% | Distance: 0.3146
+Step:   92500 | Time: 21561.3s | Stage: 2 | Success:  0.0% | Distance: 0.2732
+Step:   92600 | Time: 21587.2s | Stage: 2 | Success:  0.0% | Distance: 0.3055
+Step:   92700 | Time: 21608.8s | Stage: 2 | Success:  0.0% | Distance: 0.3258
+Step:   92800 | Time: 21632.6s | Stage: 2 | Success:  0.0% | Distance: 0.3301
+Step:   92900 | Time: 21653.1s | Stage: 2 | Success:  0.0% | Distance: 0.3102
+Step:   93000 | Time: 21673.4s | Stage: 2 | Success:  0.0% | Distance: 0.3091
+Step:   93100 | Time: 21697.5s | Stage: 2 | Success:  0.0% | Distance: 0.3266
+Step:   93200 | Time: 21720.3s | Stage: 2 | Success:  0.0% | Distance: 0.3310
+Step:   93300 | Time: 21743.6s | Stage: 2 | Success:  0.0% | Distance: 0.3158
+Step:   93400 | Time: 21765.0s | Stage: 2 | Success:  0.0% | Distance: 0.3325
+Step:   93500 | Time: 21786.2s | Stage: 2 | Success:  0.0% | Distance: 0.3155
+Step:   93600 | Time: 21808.1s | Stage: 2 | Success:  0.0% | Distance: 0.3198
+Step:   93700 | Time: 21831.5s | Stage: 2 | Success:  0.0% | Distance: 0.3212
+Step:   93800 | Time: 21855.3s | Stage: 2 | Success:  0.0% | Distance: 0.3268
+Step:   93900 | Time: 21880.5s | Stage: 2 | Success:  0.0% | Distance: 0.3262
+Step:   94000 | Time: 21905.0s | Stage: 2 | Success:  0.0% | Distance: 0.3094
+Step:   94100 | Time: 21928.7s | Stage: 2 | Success:  0.0% | Distance: 0.3002
+Step:   94200 | Time: 21951.9s | Stage: 2 | Success:  0.0% | Distance: 0.3220
+Step:   94300 | Time: 21972.7s | Stage: 2 | Success:  0.0% | Distance: 0.3397
+Step:   94400 | Time: 21993.8s | Stage: 2 | Success:  0.0% | Distance: 0.3150
+Step:   94500 | Time: 22018.0s | Stage: 2 | Success:  0.0% | Distance: 0.3337
+Step:   94600 | Time: 22042.4s | Stage: 2 | Success:  0.0% | Distance: 0.2902
+Step:   94700 | Time: 22064.5s | Stage: 2 | Success:  0.0% | Distance: 0.3804
+Step:   94800 | Time: 22085.9s | Stage: 2 | Success:  0.0% | Distance: 0.3458
+Step:   94900 | Time: 22108.4s | Stage: 2 | Success:  0.0% | Distance: 0.2112
+Step:   95000 | Time: 22129.6s | Stage: 2 | Success:  0.0% | Distance: 0.4136
+Step:   95100 | Time: 22153.0s | Stage: 2 | Success:  0.0% | Distance: 0.2287
+Step:   95200 | Time: 22175.5s | Stage: 2 | Success:  0.0% | Distance: 0.2684
+Step:   95300 | Time: 22196.2s | Stage: 2 | Success:  0.0% | Distance: 0.2671
+Step:   95400 | Time: 22218.1s | Stage: 2 | Success:  0.0% | Distance: 0.3868
+Step:   95500 | Time: 22240.5s | Stage: 2 | Success:  0.0% | Distance: 0.2983
+Step:   95600 | Time: 22265.1s | Stage: 2 | Success:  0.0% | Distance: 0.2428
+Step:   95700 | Time: 22288.5s | Stage: 2 | Success:  0.0% | Distance: 0.3749
+Step:   95800 | Time: 22311.1s | Stage: 2 | Success:  0.0% | Distance: 0.3631
+Step:   95900 | Time: 22335.2s | Stage: 2 | Success:  0.0% | Distance: 0.2710
+Step:   96000 | Time: 22356.5s | Stage: 2 | Success:  0.0% | Distance: 0.4557
+Step:   96100 | Time: 22378.6s | Stage: 2 | Success:  0.0% | Distance: 0.3146
+Step:   96200 | Time: 22398.2s | Stage: 2 | Success:  0.0% | Distance: 0.3589
+Step:   96300 | Time: 22418.4s | Stage: 2 | Success:  0.0% | Distance: 0.2891
+Step:   96400 | Time: 22440.8s | Stage: 2 | Success:  0.0% | Distance: 0.2850
+Step:   96500 | Time: 22464.0s | Stage: 2 | Success:  0.0% | Distance: 0.1752
+Step:   96600 | Time: 22487.7s | Stage: 2 | Success:  0.0% | Distance: 0.2267
+Step:   96700 | Time: 22508.6s | Stage: 2 | Success:  0.0% | Distance: 0.2769
+Step:   96800 | Time: 22528.9s | Stage: 2 | Success:  0.0% | Distance: 0.3077
+Step:   96900 | Time: 22550.0s | Stage: 2 | Success:  0.0% | Distance: 0.2638
+Step:   97000 | Time: 22571.6s | Stage: 2 | Success:  0.0% | Distance: 0.2794
+Step:   97100 | Time: 22591.9s | Stage: 2 | Success:  0.0% | Distance: 0.4433
+Step:   97200 | Time: 22612.3s | Stage: 2 | Success:  0.0% | Distance: 0.3221
+Step:   97300 | Time: 22634.3s | Stage: 2 | Success:  0.0% | Distance: 0.2495
+Step:   97400 | Time: 22656.4s | Stage: 2 | Success:  0.0% | Distance: 0.2544
+Step:   97500 | Time: 22677.9s | Stage: 2 | Success:  0.0% | Distance: 0.2594
+Step:   97600 | Time: 22700.4s | Stage: 2 | Success:  0.0% | Distance: 0.3957
+Step:   97700 | Time: 22720.0s | Stage: 2 | Success:  0.0% | Distance: 0.3896
+Step:   97800 | Time: 22741.6s | Stage: 2 | Success:  0.0% | Distance: 0.2536
+Step:   97900 | Time: 22763.9s | Stage: 2 | Success:  0.0% | Distance: 0.2913
+Step:   98000 | Time: 22786.0s | Stage: 2 | Success:  0.0% | Distance: 0.3777
+Step:   98100 | Time: 22809.1s | Stage: 2 | Success:  0.0% | Distance: 0.2759
+Step:   98200 | Time: 22831.3s | Stage: 2 | Success:  0.0% | Distance: 0.2390
+Step:   98300 | Time: 22851.6s | Stage: 2 | Success:  0.0% | Distance: 0.2727
+Step:   98400 | Time: 22872.7s | Stage: 2 | Success:  0.0% | Distance: 0.3274
+Step:   98500 | Time: 22894.5s | Stage: 2 | Success:  0.0% | Distance: 0.2170
+Step:   98600 | Time: 22915.5s | Stage: 2 | Success:  0.0% | Distance: 0.2666
+Step:   98700 | Time: 22937.8s | Stage: 2 | Success:  0.0% | Distance: 0.3012
+Step:   98800 | Time: 22960.7s | Stage: 2 | Success:  0.0% | Distance: 0.2642
+Step:   98900 | Time: 22983.9s | Stage: 2 | Success:  0.0% | Distance: 0.2770
+Step:   99000 | Time: 23007.1s | Stage: 2 | Success:  0.0% | Distance: 0.2798
+Step:   99100 | Time: 23028.6s | Stage: 2 | Success:  0.0% | Distance: 0.2227
+Step:   99200 | Time: 23049.7s | Stage: 2 | Success:  0.0% | Distance: 0.2669
+Step:   99300 | Time: 23071.2s | Stage: 2 | Success:  0.0% | Distance: 0.3021
+Step:   99400 | Time: 23093.1s | Stage: 2 | Success:  0.0% | Distance: 0.2091
+Step:   99500 | Time: 23114.4s | Stage: 2 | Success:  0.0% | Distance: 0.2987
+Step:   99600 | Time: 23138.4s | Stage: 2 | Success:  0.0% | Distance: 0.2794
+Step:   99700 | Time: 23163.4s | Stage: 2 | Success:  0.0% | Distance: 0.2454
+Step:   99800 | Time: 23189.0s | Stage: 2 | Success:  0.0% | Distance: 0.2619
+Step:   99900 | Time: 23213.7s | Stage: 2 | Success:  0.0% | Distance: 0.2509
+Step:  100000 | Time: 23236.1s | Stage: 2 | Success:  0.0% | Distance: 0.2414
+Step:  100100 | Time: 23256.3s | Stage: 2 | Success:  0.0% | Distance: 0.2905
+Step:  100200 | Time: 23278.1s | Stage: 2 | Success:  0.0% | Distance: 0.2397
+Step:  100300 | Time: 23299.9s | Stage: 2 | Success:  0.0% | Distance: 0.3196
+Step:  100400 | Time: 23325.0s | Stage: 2 | Success:  0.0% | Distance: 0.2586
+Step:  100500 | Time: 23349.1s | Stage: 2 | Success:  0.0% | Distance: 0.2765
+Step:  100600 | Time: 23373.3s | Stage: 2 | Success:  0.0% | Distance: 0.2676
+Step:  100700 | Time: 23396.2s | Stage: 2 | Success:  0.0% | Distance: 0.1944
+Step:  100800 | Time: 23417.2s | Stage: 2 | Success:  0.0% | Distance: 0.2744
+Step:  100900 | Time: 23438.8s | Stage: 2 | Success:  0.0% | Distance: 0.2804
+Step:  101000 | Time: 23458.5s | Stage: 2 | Success:  0.0% | Distance: 0.3761
+Step:  101100 | Time: 23477.3s | Stage: 2 | Success:  0.0% | Distance: 0.3553
+Step:  101200 | Time: 23498.1s | Stage: 2 | Success:  0.0% | Distance: 0.2901
+Step:  101300 | Time: 23515.8s | Stage: 2 | Success:  0.0% | Distance: 0.2568
+Step:  101400 | Time: 23533.6s | Stage: 2 | Success:  0.0% | Distance: 0.2493
+Step:  101500 | Time: 23553.8s | Stage: 2 | Success:  0.0% | Distance: 0.3439
+Step:  101600 | Time: 23574.1s | Stage: 2 | Success:  0.0% | Distance: 0.2870
+Step:  101700 | Time: 23593.0s | Stage: 2 | Success:  0.0% | Distance: 0.1705
+Step:  101800 | Time: 23611.1s | Stage: 2 | Success:  0.0% | Distance: 0.2682
+Step:  101900 | Time: 23631.2s | Stage: 2 | Success:  0.0% | Distance: 0.2912
+Step:  102000 | Time: 23650.0s | Stage: 2 | Success:  0.0% | Distance: 0.2591
+Step:  102100 | Time: 23667.7s | Stage: 2 | Success:  0.0% | Distance: 0.2519
+Step:  102200 | Time: 23685.2s | Stage: 2 | Success:  0.0% | Distance: 0.2632
+Step:  102300 | Time: 23702.8s | Stage: 2 | Success:  0.0% | Distance: 0.2675
+Step:  102400 | Time: 23721.9s | Stage: 2 | Success:  0.0% | Distance: 0.2391
+Step:  102500 | Time: 23742.4s | Stage: 2 | Success:  0.0% | Distance: 0.2565
+Step:  102600 | Time: 23762.7s | Stage: 2 | Success:  0.0% | Distance: 0.2699
+Step:  102700 | Time: 23781.7s | Stage: 2 | Success:  0.0% | Distance: 0.2572
+Step:  102800 | Time: 23801.9s | Stage: 2 | Success:  0.0% | Distance: 0.2400
+Step:  102900 | Time: 23819.5s | Stage: 2 | Success:  0.0% | Distance: 0.2542
+Step:  103000 | Time: 23837.1s | Stage: 2 | Success:  0.0% | Distance: 0.2980
+Step:  103100 | Time: 23854.8s | Stage: 2 | Success:  0.0% | Distance: 0.3021
+Step:  103200 | Time: 23875.9s | Stage: 2 | Success:  0.0% | Distance: 0.2792
+Step:  103300 | Time: 23896.5s | Stage: 2 | Success:  0.0% | Distance: 0.2705
+Step:  103400 | Time: 23918.4s | Stage: 2 | Success:  0.0% | Distance: 0.2870
+Step:  103500 | Time: 23938.3s | Stage: 2 | Success:  0.0% | Distance: 0.2974
+Step:  103600 | Time: 23955.4s | Stage: 2 | Success:  0.0% | Distance: 0.2599
+Step:  103700 | Time: 23972.2s | Stage: 2 | Success:  0.0% | Distance: 0.3400
+Step:  103800 | Time: 23988.6s | Stage: 2 | Success:  0.0% | Distance: 0.2310
+Step:  103900 | Time: 24004.2s | Stage: 2 | Success:  0.0% | Distance: 0.2934
+Step:  104000 | Time: 24020.0s | Stage: 2 | Success:  0.0% | Distance: 0.3058
+Step:  104100 | Time: 24035.5s | Stage: 2 | Success:  0.0% | Distance: 0.2494
+Step:  104200 | Time: 24052.6s | Stage: 2 | Success:  0.0% | Distance: 0.2881
+Step:  104300 | Time: 24069.1s | Stage: 2 | Success:  0.0% | Distance: 0.2933
+Step:  104400 | Time: 24087.7s | Stage: 2 | Success:  0.0% | Distance: 0.3258
+Step:  104500 | Time: 24104.6s | Stage: 2 | Success:  0.0% | Distance: 0.4053
+Step:  104600 | Time: 24120.4s | Stage: 2 | Success:  0.0% | Distance: 0.4092
+Step:  104700 | Time: 24136.7s | Stage: 2 | Success:  0.0% | Distance: 0.4055
+Step:  104800 | Time: 24153.2s | Stage: 2 | Success:  0.0% | Distance: 0.4251
+Step:  104900 | Time: 24170.4s | Stage: 2 | Success:  0.0% | Distance: 0.4638
+Step:  105000 | Time: 24187.0s | Stage: 2 | Success:  0.0% | Distance: 0.4839
+Step:  105100 | Time: 24204.8s | Stage: 2 | Success:  0.0% | Distance: 0.4071
+Step:  105200 | Time: 24222.6s | Stage: 2 | Success:  0.0% | Distance: 0.2851
+Step:  105300 | Time: 24239.6s | Stage: 2 | Success:  0.0% | Distance: 0.2720
+Step:  105400 | Time: 24258.5s | Stage: 2 | Success:  0.0% | Distance: 0.3581
+Step:  105500 | Time: 24284.4s | Stage: 2 | Success:  0.0% | Distance: 0.3806
+Step:  105600 | Time: 24304.5s | Stage: 2 | Success:  0.0% | Distance: 0.4157
+Step:  105700 | Time: 24324.0s | Stage: 2 | Success:  0.0% | Distance: 0.3877
+Step:  105800 | Time: 24342.9s | Stage: 2 | Success:  0.0% | Distance: 0.2671
+Step:  105900 | Time: 24367.2s | Stage: 2 | Success:  0.0% | Distance: 0.2795
+Step:  106000 | Time: 24386.7s | Stage: 2 | Success:  0.0% | Distance: 0.2315
+Step:  106100 | Time: 24407.4s | Stage: 2 | Success:  0.0% | Distance: 0.4222
+Step:  106200 | Time: 24430.4s | Stage: 2 | Success:  0.0% | Distance: 0.2541
+Step:  106300 | Time: 24451.4s | Stage: 2 | Success:  0.0% | Distance: 0.2177
+Step:  106400 | Time: 24473.2s | Stage: 2 | Success:  0.0% | Distance: 0.2815
+Step:  106500 | Time: 24494.2s | Stage: 2 | Success:  0.0% | Distance: 0.3775
+Step:  106600 | Time: 24513.5s | Stage: 2 | Success:  0.0% | Distance: 0.2744
+Step:  106700 | Time: 24533.6s | Stage: 2 | Success:  0.0% | Distance: 0.4574
+Step:  106800 | Time: 24552.4s | Stage: 2 | Success:  0.0% | Distance: 0.2874
+Step:  106900 | Time: 24574.3s | Stage: 2 | Success:  0.0% | Distance: 0.3305
+Step:  107000 | Time: 24597.8s | Stage: 2 | Success:  0.0% | Distance: 0.2924
+Step:  107100 | Time: 24621.7s | Stage: 2 | Success:  0.0% | Distance: 0.3321
+Step:  107200 | Time: 24644.2s | Stage: 2 | Success:  0.0% | Distance: 0.2296
+Step:  107300 | Time: 24667.9s | Stage: 2 | Success:  0.0% | Distance: 0.3912
+Step:  107400 | Time: 24691.2s | Stage: 2 | Success:  0.0% | Distance: 0.3006
+Step:  107500 | Time: 24709.8s | Stage: 2 | Success:  0.0% | Distance: 0.3187
+Step:  107600 | Time: 24730.1s | Stage: 2 | Success:  0.0% | Distance: 0.4185
+Step:  107700 | Time: 24750.1s | Stage: 2 | Success:  0.0% | Distance: 0.3744
+Step:  107800 | Time: 24771.5s | Stage: 2 | Success:  0.0% | Distance: 0.3462
+Step:  107900 | Time: 24794.1s | Stage: 2 | Success:  0.0% | Distance: 0.3335
+Step:  108000 | Time: 24814.0s | Stage: 2 | Success:  0.0% | Distance: 0.4171
+Step:  108100 | Time: 24835.0s | Stage: 2 | Success:  0.0% | Distance: 0.3111
+Step:  108200 | Time: 24857.2s | Stage: 2 | Success:  0.0% | Distance: 0.2531
+Step:  108300 | Time: 24880.7s | Stage: 2 | Success:  0.0% | Distance: 0.2830
+Step:  108400 | Time: 24901.9s | Stage: 2 | Success:  0.0% | Distance: 0.2314
+Step:  108500 | Time: 24924.6s | Stage: 2 | Success:  0.0% | Distance: 0.2947
+Step:  108600 | Time: 24947.1s | Stage: 2 | Success:  0.0% | Distance: 0.2292
+Step:  108700 | Time: 24967.0s | Stage: 2 | Success:  0.0% | Distance: 0.3038
+Step:  108800 | Time: 24987.8s | Stage: 2 | Success:  0.0% | Distance: 0.4279
+Step:  108900 | Time: 25007.2s | Stage: 2 | Success:  0.0% | Distance: 0.4585
+Step:  109000 | Time: 25027.2s | Stage: 2 | Success:  0.0% | Distance: 0.3340
+Step:  109100 | Time: 25051.3s | Stage: 2 | Success:  0.0% | Distance: 0.3377
+Step:  109200 | Time: 25076.2s | Stage: 2 | Success:  0.0% | Distance: 0.3123
+Step:  109300 | Time: 25100.1s | Stage: 2 | Success:  0.0% | Distance: 0.2807
+Step:  109400 | Time: 25124.4s | Stage: 2 | Success:  0.0% | Distance: 0.3110
+Step:  109500 | Time: 25148.0s | Stage: 2 | Success:  0.0% | Distance: 0.3534
+Step:  109600 | Time: 25170.5s | Stage: 2 | Success:  0.0% | Distance: 0.4920
+Step:  109700 | Time: 25193.2s | Stage: 2 | Success:  0.0% | Distance: 0.3788
+Step:  109800 | Time: 25216.5s | Stage: 2 | Success:  0.0% | Distance: 0.3911
+Step:  109900 | Time: 25237.9s | Stage: 2 | Success:  0.0% | Distance: 0.3418
+Step:  110000 | Time: 25258.6s | Stage: 2 | Success:  0.0% | Distance: 0.2978
+Step:  110100 | Time: 25283.6s | Stage: 2 | Success:  0.0% | Distance: 0.2711
+Step:  110200 | Time: 25308.4s | Stage: 2 | Success:  0.0% | Distance: 0.3386
+Step:  110300 | Time: 25332.2s | Stage: 2 | Success:  0.0% | Distance: 0.3028
+Step:  110400 | Time: 25353.7s | Stage: 2 | Success:  0.0% | Distance: 0.3469
+Step:  110500 | Time: 25377.2s | Stage: 2 | Success:  0.0% | Distance: 0.2199
+Step:  110600 | Time: 25401.6s | Stage: 2 | Success:  0.0% | Distance: 0.3394
+Step:  110700 | Time: 25425.9s | Stage: 2 | Success:  0.0% | Distance: 0.3287
+Step:  110800 | Time: 25451.1s | Stage: 2 | Success:  0.0% | Distance: 0.2995
+Step:  110900 | Time: 25475.9s | Stage: 2 | Success:  0.0% | Distance: 0.3158
+Step:  111000 | Time: 25501.0s | Stage: 2 | Success:  0.0% | Distance: 0.2440
+Step:  111100 | Time: 25525.5s | Stage: 2 | Success:  0.0% | Distance: 0.2851
+Step:  111200 | Time: 25549.7s | Stage: 2 | Success:  0.0% | Distance: 0.2697
+Step:  111300 | Time: 25573.0s | Stage: 2 | Success:  0.0% | Distance: 0.3357
+Step:  111400 | Time: 25597.6s | Stage: 2 | Success:  0.0% | Distance: 0.3515
+Step:  111500 | Time: 25623.6s | Stage: 2 | Success:  0.0% | Distance: 0.3238
+Step:  111600 | Time: 25650.3s | Stage: 2 | Success:  0.0% | Distance: 0.3699
+Step:  111700 | Time: 25672.7s | Stage: 2 | Success:  0.0% | Distance: 0.3713
+Step:  111800 | Time: 25695.8s | Stage: 2 | Success:  0.0% | Distance: 0.3741
+Step:  111900 | Time: 25717.1s | Stage: 2 | Success:  0.0% | Distance: 0.3419
+Step:  112000 | Time: 25741.6s | Stage: 2 | Success:  0.0% | Distance: 0.3466
+Step:  112100 | Time: 25767.4s | Stage: 2 | Success:  0.0% | Distance: 0.3707
+Step:  112200 | Time: 25794.4s | Stage: 2 | Success:  0.0% | Distance: 0.3400
+Step:  112300 | Time: 25818.3s | Stage: 2 | Success:  0.0% | Distance: 0.2829
+Step:  112400 | Time: 25843.7s | Stage: 2 | Success:  0.0% | Distance: 0.3182
+Step:  112500 | Time: 25871.3s | Stage: 2 | Success:  0.0% | Distance: 0.2630
+Step:  112600 | Time: 25894.9s | Stage: 2 | Success:  0.0% | Distance: 0.3276
+Step:  112700 | Time: 25921.1s | Stage: 2 | Success:  0.0% | Distance: 0.3009
+Step:  112800 | Time: 25946.1s | Stage: 2 | Success:  0.0% | Distance: 0.3075
+Step:  112900 | Time: 25968.6s | Stage: 2 | Success:  0.0% | Distance: 0.3628
+Step:  113000 | Time: 25992.9s | Stage: 2 | Success:  0.0% | Distance: 0.2908
+Step:  113100 | Time: 26016.4s | Stage: 2 | Success:  0.0% | Distance: 0.3020
+Step:  113200 | Time: 26038.9s | Stage: 2 | Success:  0.0% | Distance: 0.3360
+Step:  113300 | Time: 26063.8s | Stage: 2 | Success:  0.0% | Distance: 0.2874
+Step:  113400 | Time: 26088.7s | Stage: 2 | Success:  0.0% | Distance: 0.2483
+Step:  113500 | Time: 26113.1s | Stage: 2 | Success:  0.0% | Distance: 0.1859
+Step:  113600 | Time: 26136.8s | Stage: 2 | Success:  0.0% | Distance: 0.2843
+Step:  113700 | Time: 26161.6s | Stage: 2 | Success:  0.0% | Distance: 0.2966
+Step:  113800 | Time: 26187.3s | Stage: 2 | Success:  0.0% | Distance: 0.2319
+Step:  113900 | Time: 26215.4s | Stage: 2 | Success:  0.0% | Distance: 0.2623
+Step:  114000 | Time: 26243.8s | Stage: 2 | Success:  0.0% | Distance: 0.2354
+Step:  114100 | Time: 26269.1s | Stage: 2 | Success:  0.0% | Distance: 0.3238
+Step:  114200 | Time: 26297.0s | Stage: 2 | Success:  0.0% | Distance: 0.2718
+Step:  114300 | Time: 26325.2s | Stage: 2 | Success:  0.0% | Distance: 0.3018
+Step:  114400 | Time: 26351.4s | Stage: 2 | Success:  0.0% | Distance: 0.2556
+Step:  114500 | Time: 26377.4s | Stage: 2 | Success:  0.0% | Distance: 0.1234
+Step:  114600 | Time: 26408.9s | Stage: 2 | Success:  0.0% | Distance: 0.2482
+Step:  114700 | Time: 26435.2s | Stage: 2 | Success:  0.0% | Distance: 0.2439
+Step:  114800 | Time: 26459.7s | Stage: 2 | Success:  0.0% | Distance: 0.2797
+Step:  114900 | Time: 26485.8s | Stage: 2 | Success:  0.0% | Distance: 0.2776
+Step:  115000 | Time: 26510.2s | Stage: 2 | Success:  0.0% | Distance: 0.2773
+Step:  115100 | Time: 26533.8s | Stage: 2 | Success:  0.0% | Distance: 0.3060
+Step:  115200 | Time: 26554.8s | Stage: 2 | Success:  0.0% | Distance: 0.2284
+Step:  115300 | Time: 26573.6s | Stage: 2 | Success:  0.0% | Distance: 0.2410
+Step:  115400 | Time: 26593.8s | Stage: 2 | Success:  0.0% | Distance: 0.1976
+Step:  115500 | Time: 26616.1s | Stage: 2 | Success:  0.0% | Distance: 0.2104
+Step:  115600 | Time: 26637.4s | Stage: 2 | Success:  0.0% | Distance: 0.2597
+Step:  115700 | Time: 26660.8s | Stage: 2 | Success:  0.0% | Distance: 0.2071
+Step:  115800 | Time: 26686.0s | Stage: 2 | Success:  0.0% | Distance: 0.2183
+Step:  115900 | Time: 26709.3s | Stage: 2 | Success:  0.0% | Distance: 0.3416
+Step:  116000 | Time: 26730.7s | Stage: 2 | Success:  0.0% | Distance: 0.2151
+Step:  116100 | Time: 26755.0s | Stage: 2 | Success:  0.0% | Distance: 0.2366
+Step:  116200 | Time: 26777.9s | Stage: 2 | Success:  0.0% | Distance: 0.2345
+Step:  116300 | Time: 26801.1s | Stage: 2 | Success:  0.0% | Distance: 0.2423
+Step:  116400 | Time: 26827.0s | Stage: 2 | Success:  0.0% | Distance: 0.2933
+Step:  116500 | Time: 26850.0s | Stage: 2 | Success:  0.0% | Distance: 0.2349
+Step:  116600 | Time: 26874.3s | Stage: 2 | Success:  0.0% | Distance: 0.2334
+Step:  116700 | Time: 26898.4s | Stage: 2 | Success:  0.0% | Distance: 0.2416
+Step:  116800 | Time: 26921.7s | Stage: 2 | Success:  0.0% | Distance: 0.3961
+Step:  116900 | Time: 26943.2s | Stage: 2 | Success:  0.0% | Distance: 0.3804
+Step:  117000 | Time: 26967.8s | Stage: 2 | Success:  0.0% | Distance: 0.2595
+Step:  117100 | Time: 26991.3s | Stage: 2 | Success:  0.0% | Distance: 0.4017
+Step:  117200 | Time: 27015.8s | Stage: 2 | Success:  0.0% | Distance: 0.2309
+Step:  117300 | Time: 27040.3s | Stage: 2 | Success:  0.0% | Distance: 0.2171
+Step:  117400 | Time: 27048.9s | Stage: 2 | Success:  0.0% | Distance: 0.6325
+Step:  117500 | Time: 27052.3s | Stage: 2 | Success:  0.0% | Distance: 0.6226
+Step:  117600 | Time: 27056.1s | Stage: 2 | Success:  0.0% | Distance: 0.6280
+Step:  117700 | Time: 27080.0s | Stage: 2 | Success:  0.0% | Distance: 0.3189
+Step:  117800 | Time: 27104.2s | Stage: 2 | Success:  0.0% | Distance: 0.3204
+Step:  117900 | Time: 27126.9s | Stage: 2 | Success:  0.0% | Distance: 0.2031
+Step:  118000 | Time: 27150.7s | Stage: 2 | Success:  0.0% | Distance: 0.2963
+Step:  118100 | Time: 27173.6s | Stage: 2 | Success:  0.0% | Distance: 0.3169
+Step:  118200 | Time: 27196.5s | Stage: 2 | Success:  0.0% | Distance: 0.2274
+Step:  118300 | Time: 27219.8s | Stage: 2 | Success:  0.0% | Distance: 0.2534
+Step:  118400 | Time: 27243.1s | Stage: 2 | Success:  0.0% | Distance: 0.2643
+Step:  118500 | Time: 27266.9s | Stage: 2 | Success:  0.0% | Distance: 0.2329
+Step:  118600 | Time: 27289.2s | Stage: 2 | Success:  0.0% | Distance: 0.2221
+Step:  118700 | Time: 27311.3s | Stage: 2 | Success:  0.0% | Distance: 0.2204
+Step:  118800 | Time: 27333.5s | Stage: 2 | Success:  0.0% | Distance: 0.2027
+Step:  118900 | Time: 27355.2s | Stage: 2 | Success:  0.0% | Distance: 0.2103
+Step:  119000 | Time: 27376.6s | Stage: 2 | Success:  0.0% | Distance: 0.2326
+Step:  119100 | Time: 27399.7s | Stage: 2 | Success:  0.0% | Distance: 0.2031
+Step:  119200 | Time: 27414.7s | Stage: 2 | Success:  0.0% | Distance: 0.4254
+Step:  119300 | Time: 27423.5s | Stage: 2 | Success:  0.0% | Distance: 0.5872
+Step:  119400 | Time: 27428.3s | Stage: 2 | Success:  0.0% | Distance: 0.5829
+Step:  119500 | Time: 27449.3s | Stage: 2 | Success:  0.0% | Distance: 0.2420
+Step:  119600 | Time: 27469.4s | Stage: 2 | Success:  0.0% | Distance: 0.2401
+Step:  119700 | Time: 27491.9s | Stage: 2 | Success:  0.0% | Distance: 0.2435
+Step:  119800 | Time: 27510.7s | Stage: 2 | Success:  0.0% | Distance: 0.5848
+Step:  119900 | Time: 27515.2s | Stage: 2 | Success:  0.0% | Distance: 0.5550
+Stage 2 | Episode 400/350 | Success: 0.00% (target: 65%) | Progress: 0%
+Step:  120000 | Time: 27521.2s | Stage: 2 | Success:  0.0% | Distance: 0.5382
+Step:  120100 | Time: 27543.8s | Stage: 2 | Success:  0.0% | Distance: 0.2129
+Step:  120200 | Time: 27567.1s | Stage: 2 | Success:  0.0% | Distance: 0.2454
+Step:  120300 | Time: 27589.9s | Stage: 2 | Success:  0.0% | Distance: 0.2265
+Step:  120400 | Time: 27605.7s | Stage: 2 | Success:  0.0% | Distance: 0.3954
+Step:  120500 | Time: 27619.2s | Stage: 2 | Success:  0.0% | Distance: 0.3981
+Step:  120600 | Time: 27637.8s | Stage: 2 | Success:  0.0% | Distance: 0.3333
+-----------------------------------
+| curriculum/          |          |
+|    stage             | 2        |
+|    success_rate      | 0        |
+| env/                 |          |
+|    alignment         | 0.729    |
+|    cube_visible      | 1        |
+|    distance_to_cube  | 0.333    |
+| reward/              |          |
+|    alignment_reward  | 0        |
+|    approach_rate     | 0        |
+|    blind_approach    | False    |
+|    collision_penalty | 0        |
+|    distance_reward   | -0.111   |
+|    recovery_bonus    | 0        |
+|    total_reward      | 9.89     |
+|    visibility_reward | 10       |
+| rollout/             |          |
+|    ep_len_mean       | 300      |
+|    ep_rew_mean       | 2.36e+03 |
+| time/                |          |
+|    episodes          | 900      |
+|    fps               | 4        |
+|    time_elapsed      | 27638    |
+|    total_timesteps   | 270600   |
+| train/               |          |
+|    actor_loss        | -878     |
+|    critic_loss       | 149      |
+|    ent_coef          | 0.548    |
+|    ent_coef_loss     | -0.179   |
+|    learning_rate     | 0.0003   |
+|    n_updates         | 270497   |
+-----------------------------------
+Step:  120700 | Time: 27660.0s | Stage: 2 | Success:  0.0% | Distance: 0.2526
+Step:  120800 | Time: 27682.4s | Stage: 2 | Success:  0.0% | Distance: 0.2796
+Step:  120900 | Time: 27706.5s | Stage: 2 | Success:  0.0% | Distance: 0.2495
+Step:  121000 | Time: 27729.1s | Stage: 2 | Success:  0.0% | Distance: 0.2699
+Step:  121100 | Time: 27752.3s | Stage: 2 | Success:  0.0% | Distance: 0.2487
+Step:  121200 | Time: 27775.4s | Stage: 2 | Success:  0.0% | Distance: 0.2747
+Step:  121300 | Time: 27792.9s | Stage: 2 | Success:  0.0% | Distance: 0.5760
+Step:  121400 | Time: 27809.0s | Stage: 2 | Success:  0.0% | Distance: 0.3820
+Step:  121500 | Time: 27825.1s | Stage: 2 | Success:  0.0% | Distance: 0.5677
+Step:  121600 | Time: 27836.8s | Stage: 2 | Success:  0.0% | Distance: 0.5488
+Step:  121700 | Time: 27847.9s | Stage: 2 | Success:  0.0% | Distance: 0.5431
+Step:  121800 | Time: 27866.9s | Stage: 2 | Success:  0.0% | Distance: 0.2898
+Step:  121900 | Time: 27881.8s | Stage: 2 | Success:  0.0% | Distance: 0.3263
+Step:  122000 | Time: 27899.5s | Stage: 2 | Success:  0.0% | Distance: 0.3053
+Step:  122100 | Time: 27918.0s | Stage: 2 | Success:  0.0% | Distance: 0.3142
+Step:  122200 | Time: 27938.3s | Stage: 2 | Success:  0.0% | Distance: 0.3449
+Step:  122300 | Time: 27955.5s | Stage: 2 | Success:  0.0% | Distance: 0.5113
+Step:  122400 | Time: 27971.9s | Stage: 2 | Success:  0.0% | Distance: 0.4416
+Step:  122500 | Time: 27991.8s | Stage: 2 | Success:  0.0% | Distance: 0.4940
+Step:  122600 | Time: 28006.4s | Stage: 2 | Success:  0.0% | Distance: 0.5032
+Step:  122700 | Time: 28023.0s | Stage: 2 | Success:  0.0% | Distance: 0.4878
+Step:  122800 | Time: 28041.5s | Stage: 2 | Success:  0.0% | Distance: 0.4685
+Step:  122900 | Time: 28055.8s | Stage: 2 | Success:  0.0% | Distance: 0.4418
+Step:  123000 | Time: 28070.1s | Stage: 2 | Success:  0.0% | Distance: 0.4772
+Step:  123100 | Time: 28086.8s | Stage: 2 | Success:  0.0% | Distance: 0.4678
+Step:  123200 | Time: 28102.3s | Stage: 2 | Success:  0.0% | Distance: 0.4786
+Step:  123300 | Time: 28117.7s | Stage: 2 | Success:  0.0% | Distance: 0.4529
+Step:  123400 | Time: 28134.1s | Stage: 2 | Success:  0.0% | Distance: 0.4590
+Step:  123500 | Time: 28147.5s | Stage: 2 | Success:  0.0% | Distance: 0.4763
+Step:  123600 | Time: 28163.8s | Stage: 2 | Success:  0.0% | Distance: 0.4580
+Step:  123700 | Time: 28180.7s | Stage: 2 | Success:  0.0% | Distance: 0.5023
+Step:  123800 | Time: 28198.9s | Stage: 2 | Success:  0.0% | Distance: 0.4732
+Step:  123900 | Time: 28217.5s | Stage: 2 | Success:  0.0% | Distance: 0.4850
+Step:  124000 | Time: 28235.7s | Stage: 2 | Success:  0.0% | Distance: 0.4263
+Step:  124100 | Time: 28255.2s | Stage: 2 | Success:  0.0% | Distance: 0.4498
+Step:  124200 | Time: 28274.5s | Stage: 2 | Success:  0.0% | Distance: 0.4359
+Step:  124300 | Time: 28291.3s | Stage: 2 | Success:  0.0% | Distance: 0.4649
+Step:  124400 | Time: 28310.5s | Stage: 2 | Success:  0.0% | Distance: 0.4529
+Step:  124500 | Time: 28328.7s | Stage: 2 | Success:  0.0% | Distance: 0.4592
+Step:  124600 | Time: 28345.0s | Stage: 2 | Success:  0.0% | Distance: 0.4915
+Step:  124700 | Time: 28361.2s | Stage: 2 | Success:  0.0% | Distance: 0.4753
+Step:  124800 | Time: 28381.4s | Stage: 2 | Success:  0.0% | Distance: 0.4744
+Step:  124900 | Time: 28399.1s | Stage: 2 | Success:  0.0% | Distance: 0.4492
+Step:  125000 | Time: 28417.4s | Stage: 2 | Success:  0.0% | Distance: 0.4400
+Step:  125100 | Time: 28435.6s | Stage: 2 | Success:  0.0% | Distance: 0.4307
+Step:  125200 | Time: 28453.2s | Stage: 2 | Success:  0.0% | Distance: 0.4523
+Step:  125300 | Time: 28470.6s | Stage: 2 | Success:  0.0% | Distance: 0.4372
+Step:  125400 | Time: 28489.8s | Stage: 2 | Success:  0.0% | Distance: 0.4257
+Step:  125500 | Time: 28509.6s | Stage: 2 | Success:  0.0% | Distance: 0.4559
+Step:  125600 | Time: 28529.5s | Stage: 2 | Success:  0.0% | Distance: 0.4762
+Step:  125700 | Time: 28549.4s | Stage: 2 | Success:  0.0% | Distance: 0.4817
+Step:  125800 | Time: 28568.1s | Stage: 2 | Success:  0.0% | Distance: 0.4135
+Step:  125900 | Time: 28587.3s | Stage: 2 | Success:  0.0% | Distance: 0.4376
+Step:  126000 | Time: 28607.0s | Stage: 2 | Success:  0.0% | Distance: 0.4369
+Step:  126100 | Time: 28626.6s | Stage: 2 | Success:  0.0% | Distance: 0.4373
+Step:  126200 | Time: 28646.4s | Stage: 2 | Success:  0.0% | Distance: 0.4501
+Step:  126300 | Time: 28666.5s | Stage: 2 | Success:  0.0% | Distance: 0.4726
+Step:  126400 | Time: 28686.2s | Stage: 2 | Success:  0.0% | Distance: 0.4154
+Step:  126500 | Time: 28706.2s | Stage: 2 | Success:  0.0% | Distance: 0.4256
+Step:  126600 | Time: 28726.7s | Stage: 2 | Success:  0.0% | Distance: 0.4197
+Step:  126700 | Time: 28746.7s | Stage: 2 | Success:  0.0% | Distance: 0.4133
+Step:  126800 | Time: 28767.4s | Stage: 2 | Success:  0.0% | Distance: 0.4155
+Step:  126900 | Time: 28786.1s | Stage: 2 | Success:  0.0% | Distance: 0.4249
+Step:  127000 | Time: 28805.0s | Stage: 2 | Success:  0.0% | Distance: 0.4092
+Step:  127100 | Time: 28822.2s | Stage: 2 | Success:  0.0% | Distance: 0.4659
+Step:  127200 | Time: 28842.2s | Stage: 2 | Success:  0.0% | Distance: 0.1416
+Step:  127300 | Time: 28860.7s | Stage: 2 | Success:  0.0% | Distance: 0.1616
+Step:  127400 | Time: 28879.6s | Stage: 2 | Success:  0.0% | Distance: 0.1579
+Step:  127500 | Time: 28902.8s | Stage: 2 | Success:  0.0% | Distance: 0.1862
+Step:  127600 | Time: 28924.1s | Stage: 2 | Success:  0.0% | Distance: 0.1992
+Step:  127700 | Time: 28950.5s | Stage: 2 | Success:  0.0% | Distance: 0.2049
+Step:  127800 | Time: 28974.4s | Stage: 2 | Success:  0.0% | Distance: 0.2006
+Step:  127900 | Time: 28991.8s | Stage: 2 | Success:  1.0% | Distance: 0.2301
+Step:  128000 | Time: 29018.7s | Stage: 2 | Success:  1.0% | Distance: 0.2338
+Step:  128100 | Time: 29047.0s | Stage: 2 | Success:  1.0% | Distance: 0.2425
+Step:  128200 | Time: 29072.2s | Stage: 2 | Success:  1.0% | Distance: 0.2246
+Step:  128300 | Time: 29099.8s | Stage: 2 | Success:  1.0% | Distance: 0.2198
+Step:  128400 | Time: 29128.2s | Stage: 2 | Success:  1.0% | Distance: 0.2068
+Step:  128500 | Time: 29152.1s | Stage: 2 | Success:  1.0% | Distance: 0.2096
+Step:  128600 | Time: 29179.2s | Stage: 2 | Success:  1.0% | Distance: 0.2615
+Step:  128700 | Time: 29205.6s | Stage: 2 | Success:  1.0% | Distance: 0.2575
+Step:  128800 | Time: 29230.2s | Stage: 2 | Success:  1.0% | Distance: 0.2855
+Step:  128900 | Time: 29252.8s | Stage: 2 | Success:  1.0% | Distance: 0.3013
+Step:  129000 | Time: 29276.9s | Stage: 2 | Success:  1.0% | Distance: 0.2741
+Step:  129100 | Time: 29302.3s | Stage: 2 | Success:  1.0% | Distance: 0.2992
+Step:  129200 | Time: 29328.2s | Stage: 2 | Success:  1.0% | Distance: 0.3055
+Step:  129300 | Time: 29354.8s | Stage: 2 | Success:  1.0% | Distance: 0.2802
+Step:  129400 | Time: 29380.3s | Stage: 2 | Success:  1.0% | Distance: 0.2437
+Step:  129500 | Time: 29408.1s | Stage: 2 | Success:  1.0% | Distance: 0.2016
+Step:  129600 | Time: 29436.0s | Stage: 2 | Success:  1.0% | Distance: 0.2261
+Step:  129700 | Time: 29462.7s | Stage: 2 | Success:  1.0% | Distance: 0.2935
+Step:  129800 | Time: 29491.6s | Stage: 2 | Success:  1.0% | Distance: 0.2717
+Step:  129900 | Time: 29520.9s | Stage: 2 | Success:  1.0% | Distance: 0.2679
+Step:  130000 | Time: 29547.0s | Stage: 2 | Success:  1.0% | Distance: 0.2640
+Step:  130100 | Time: 29575.5s | Stage: 2 | Success:  1.0% | Distance: 0.2554
+Step:  130200 | Time: 29604.3s | Stage: 2 | Success:  1.0% | Distance: 0.2794
+Step:  130300 | Time: 29626.4s | Stage: 2 | Success:  1.0% | Distance: 0.2640
+Step:  130400 | Time: 29655.0s | Stage: 2 | Success:  1.0% | Distance: 0.2555
+Step:  130500 | Time: 29682.3s | Stage: 2 | Success:  1.0% | Distance: 0.2626
+Step:  130600 | Time: 29705.7s | Stage: 2 | Success:  1.0% | Distance: 0.2677
+Step:  130700 | Time: 29731.8s | Stage: 2 | Success:  1.0% | Distance: 0.2651
+Step:  130800 | Time: 29757.7s | Stage: 2 | Success:  1.0% | Distance: 0.2399
+Step:  130900 | Time: 29780.4s | Stage: 2 | Success:  1.0% | Distance: 0.3340
+Step:  131000 | Time: 29805.2s | Stage: 2 | Success:  1.0% | Distance: 0.2902
+Step:  131100 | Time: 29829.1s | Stage: 2 | Success:  1.0% | Distance: 0.4170
+Step:  131200 | Time: 29848.7s | Stage: 2 | Success:  1.0% | Distance: 0.4263
+Step:  131300 | Time: 29867.6s | Stage: 2 | Success:  1.0% | Distance: 0.4019
+Step:  131400 | Time: 29887.1s | Stage: 2 | Success:  1.0% | Distance: 0.3990
+Step:  131500 | Time: 29908.6s | Stage: 2 | Success:  1.0% | Distance: 0.2681
+Step:  131600 | Time: 29930.6s | Stage: 2 | Success:  1.0% | Distance: 0.3521
+Step:  131700 | Time: 29951.1s | Stage: 2 | Success:  1.0% | Distance: 0.2527
+Step:  131800 | Time: 29975.0s | Stage: 2 | Success:  1.0% | Distance: 0.3360
+Step:  131900 | Time: 29998.8s | Stage: 2 | Success:  1.0% | Distance: 0.2762
+Step:  132000 | Time: 30020.4s | Stage: 2 | Success:  1.0% | Distance: 0.3165
+Step:  132100 | Time: 30041.2s | Stage: 2 | Success:  1.0% | Distance: 0.3450
+Step:  132200 | Time: 30065.0s | Stage: 2 | Success:  1.0% | Distance: 0.3510
+Step:  132300 | Time: 30088.5s | Stage: 2 | Success:  1.0% | Distance: 0.3334
+Step:  132400 | Time: 30110.5s | Stage: 2 | Success:  1.0% | Distance: 0.4181
+Step:  132500 | Time: 30133.8s | Stage: 2 | Success:  1.0% | Distance: 0.3388
+Step:  132600 | Time: 30155.1s | Stage: 2 | Success:  1.0% | Distance: 0.3465
+Step:  132700 | Time: 30179.8s | Stage: 2 | Success:  1.0% | Distance: 0.3165
+Step:  132800 | Time: 30200.6s | Stage: 2 | Success:  1.0% | Distance: 0.2904
+Step:  132900 | Time: 30222.8s | Stage: 2 | Success:  1.0% | Distance: 0.2780
+Step:  133000 | Time: 30246.9s | Stage: 2 | Success:  1.0% | Distance: 0.2968
+Step:  133100 | Time: 30270.5s | Stage: 2 | Success:  1.0% | Distance: 0.2656
+Step:  133200 | Time: 30293.9s | Stage: 2 | Success:  1.0% | Distance: 0.2898
+Step:  133300 | Time: 30316.2s | Stage: 2 | Success:  1.0% | Distance: 0.4075
+Step:  133400 | Time: 30338.5s | Stage: 2 | Success:  1.0% | Distance: 0.3229
+Step:  133500 | Time: 30361.9s | Stage: 2 | Success:  1.0% | Distance: 0.2931
+Step:  133600 | Time: 30383.9s | Stage: 2 | Success:  1.0% | Distance: 0.2928
+Step:  133700 | Time: 30408.2s | Stage: 2 | Success:  1.0% | Distance: 0.2920
+Step:  133800 | Time: 30434.5s | Stage: 2 | Success:  1.0% | Distance: 0.2610
+Step:  133900 | Time: 30457.1s | Stage: 2 | Success:  1.0% | Distance: 0.2653
+Step:  134000 | Time: 30483.2s | Stage: 2 | Success:  1.0% | Distance: 0.2798
+Step:  134100 | Time: 30508.7s | Stage: 2 | Success:  1.0% | Distance: 0.2469
+Step:  134200 | Time: 30532.3s | Stage: 2 | Success:  1.0% | Distance: 0.2716
+Step:  134300 | Time: 30558.9s | Stage: 2 | Success:  1.0% | Distance: 0.2552
+Step:  134400 | Time: 30585.1s | Stage: 2 | Success:  1.0% | Distance: 0.2494
+Step:  134500 | Time: 30607.6s | Stage: 2 | Success:  1.0% | Distance: 0.2633
+Step:  134600 | Time: 30634.2s | Stage: 2 | Success:  1.0% | Distance: 0.2331
+Step:  134700 | Time: 30660.9s | Stage: 2 | Success:  1.0% | Distance: 0.2701
+Step:  134800 | Time: 30685.0s | Stage: 2 | Success:  1.0% | Distance: 0.2415
+Step:  134900 | Time: 30711.2s | Stage: 2 | Success:  1.0% | Distance: 0.1544
+Step:  135000 | Time: 30740.3s | Stage: 2 | Success:  1.0% | Distance: 0.1672
+Step:  135100 | Time: 30764.1s | Stage: 2 | Success:  2.0% | Distance: 0.1874
+Step:  135200 | Time: 30792.9s | Stage: 2 | Success:  2.0% | Distance: 0.2139
+Step:  135300 | Time: 30821.0s | Stage: 2 | Success:  2.0% | Distance: 0.2122
+Step:  135400 | Time: 30844.4s | Stage: 2 | Success:  3.0% | Distance: 0.1935
+Step:  135500 | Time: 30868.9s | Stage: 2 | Success:  3.0% | Distance: 0.1887
+Step:  135600 | Time: 30893.6s | Stage: 2 | Success:  3.0% | Distance: 0.1807
+Step:  135700 | Time: 30917.6s | Stage: 2 | Success:  4.0% | Distance: 0.2218
+Step:  135800 | Time: 30944.1s | Stage: 2 | Success:  4.0% | Distance: 0.2210
+Step:  135900 | Time: 30971.3s | Stage: 2 | Success:  4.0% | Distance: 0.2107
+Step:  136000 | Time: 30996.7s | Stage: 2 | Success:  4.0% | Distance: 0.2122
+Step:  136100 | Time: 31023.6s | Stage: 2 | Success:  4.0% | Distance: 0.1750
+Step:  136200 | Time: 31051.3s | Stage: 2 | Success:  4.0% | Distance: 0.1937
+Step:  136300 | Time: 31074.6s | Stage: 2 | Success:  5.0% | Distance: 0.2672
+Step:  136400 | Time: 31101.5s | Stage: 2 | Success:  5.0% | Distance: 0.2515
+Step:  136500 | Time: 31129.2s | Stage: 2 | Success:  5.0% | Distance: 0.2533
+Step:  136600 | Time: 31153.8s | Stage: 2 | Success:  5.0% | Distance: 0.2411
+Step:  136700 | Time: 31181.0s | Stage: 2 | Success:  5.0% | Distance: 0.2751
+Step:  136800 | Time: 31208.0s | Stage: 2 | Success:  5.0% | Distance: 0.2474
+Step:  136900 | Time: 31233.3s | Stage: 2 | Success:  5.0% | Distance: 0.2621
+Step:  137000 | Time: 31257.9s | Stage: 2 | Success:  5.0% | Distance: 0.2359
+Step:  137100 | Time: 31282.7s | Stage: 2 | Success:  5.0% | Distance: 0.2784
+Step:  137200 | Time: 31307.6s | Stage: 2 | Success:  5.0% | Distance: 0.2827
+Step:  137300 | Time: 31332.1s | Stage: 2 | Success:  5.0% | Distance: 0.2699
+Step:  137400 | Time: 31356.4s | Stage: 2 | Success:  5.0% | Distance: 0.2640
+Step:  137500 | Time: 31381.7s | Stage: 2 | Success:  5.0% | Distance: 0.2341
+Step:  137600 | Time: 31407.4s | Stage: 2 | Success:  5.0% | Distance: 0.2352
+Step:  137700 | Time: 31429.8s | Stage: 2 | Success:  5.0% | Distance: 0.2606
+Step:  137800 | Time: 31454.7s | Stage: 2 | Success:  5.0% | Distance: 0.2545
+Step:  137900 | Time: 31477.5s | Stage: 2 | Success:  5.0% | Distance: 0.2424
+Step:  138000 | Time: 31502.6s | Stage: 2 | Success:  5.0% | Distance: 0.2508
+Step:  138100 | Time: 31528.0s | Stage: 2 | Success:  5.0% | Distance: 0.2521
+Step:  138200 | Time: 31553.0s | Stage: 2 | Success:  5.0% | Distance: 0.2681
+Step:  138300 | Time: 31578.9s | Stage: 2 | Success:  5.0% | Distance: 0.2576
+Step:  138400 | Time: 31603.4s | Stage: 2 | Success:  5.0% | Distance: 0.2220
+Step:  138500 | Time: 31627.5s | Stage: 2 | Success:  5.0% | Distance: 0.2760
+Step:  138600 | Time: 31650.9s | Stage: 2 | Success:  5.0% | Distance: 0.2874
+Step:  138700 | Time: 31673.2s | Stage: 2 | Success:  5.0% | Distance: 0.2983
+Step:  138800 | Time: 31694.9s | Stage: 2 | Success:  5.0% | Distance: 0.2733
+Step:  138900 | Time: 31717.4s | Stage: 2 | Success:  5.0% | Distance: 0.2786
+Step:  139000 | Time: 31740.8s | Stage: 2 | Success:  5.0% | Distance: 0.1556
+Step:  139100 | Time: 31765.5s | Stage: 2 | Success:  5.0% | Distance: 0.3776
+Step:  139200 | Time: 31788.1s | Stage: 2 | Success:  5.0% | Distance: 0.3704
+Step:  139300 | Time: 31813.5s | Stage: 2 | Success:  5.0% | Distance: 0.2985
+Step:  139400 | Time: 31838.3s | Stage: 2 | Success:  5.0% | Distance: 0.2976
+Step:  139500 | Time: 31862.7s | Stage: 2 | Success:  5.0% | Distance: 0.3398
+Step:  139600 | Time: 31886.1s | Stage: 2 | Success:  5.0% | Distance: 0.3313
+Step:  139700 | Time: 31909.0s | Stage: 2 | Success:  5.0% | Distance: 0.2386
+Step:  139800 | Time: 31932.4s | Stage: 2 | Success:  5.0% | Distance: 0.2371
+Step:  139900 | Time: 31954.8s | Stage: 2 | Success:  5.0% | Distance: 0.2946
+Step:  140000 | Time: 31976.9s | Stage: 2 | Success:  5.0% | Distance: 0.3355
+Step:  140100 | Time: 32001.2s | Stage: 2 | Success:  5.0% | Distance: 0.2950
+Step:  140200 | Time: 32023.8s | Stage: 2 | Success:  5.0% | Distance: 0.3032
+Step:  140300 | Time: 32046.6s | Stage: 2 | Success:  5.0% | Distance: 0.2533
+Step:  140400 | Time: 32071.1s | Stage: 2 | Success:  5.0% | Distance: 0.3099
+Step:  140500 | Time: 32095.3s | Stage: 2 | Success:  5.0% | Distance: 0.3207
+Step:  140600 | Time: 32119.5s | Stage: 2 | Success:  5.0% | Distance: 0.2699
+Step:  140700 | Time: 32143.4s | Stage: 2 | Success:  5.0% | Distance: 0.3168
+Step:  140800 | Time: 32169.2s | Stage: 2 | Success:  5.0% | Distance: 0.3474
+Step:  140900 | Time: 32196.1s | Stage: 2 | Success:  5.0% | Distance: 0.3019
+Step:  141000 | Time: 32222.9s | Stage: 2 | Success:  5.0% | Distance: 0.3077
+Step:  141100 | Time: 32247.2s | Stage: 2 | Success:  5.0% | Distance: 0.2768
+Step:  141200 | Time: 32272.7s | Stage: 2 | Success:  5.0% | Distance: 0.2734
+Step:  141300 | Time: 32297.8s | Stage: 2 | Success:  5.0% | Distance: 0.1974
+Step:  141400 | Time: 32322.3s | Stage: 2 | Success:  5.0% | Distance: 0.2973
+Step:  141500 | Time: 32345.1s | Stage: 2 | Success:  5.0% | Distance: 0.3086
+Step:  141600 | Time: 32372.2s | Stage: 2 | Success:  5.0% | Distance: 0.2677

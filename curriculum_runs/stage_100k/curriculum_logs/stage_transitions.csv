@@ -1,0 +1,4 @@
+timestamp,stage,episode,total_episodes,success_rate,avg_distance,avg_alignment,transition
+2026-01-01 22:46:09,1,100,100,0.790,0.271,0.452,UPDATE
+2026-01-02 00:39:20,1,200,200,0.980,0.395,0.731,UPDATE
+2026-01-02 02:24:15,1,300,300,0.970,0.299,0.519,UPDATE
