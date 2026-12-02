@@ -1,0 +1,5 @@
+run,train_episodes,train_success_last100_%,eval_episodes,eval_success_%,ci95_low_%,ci95_high_%,eval_final_visible_%,eval_mean_final_distance_m,eval_mean_final_alignment
+baseline_cfgA_seed1,690,57.0,200,100.0,98.1,100.0,100.0,0.281,0.901
+baseline_cfgB_seed1,690,98.0,200,99.0,96.4,99.7,99.0,0.243,0.603
+baseline_cfgC_seed1,690,71.0,200,36.5,30.1,43.4,36.5,0.333,0.853
+baseline_cfgD_seed1,690,72.0,200,69.5,62.8,75.5,94.0,0.335,0.975
