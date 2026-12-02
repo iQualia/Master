@@ -34,3 +34,19 @@ python plots.py
 Settings: learning rate 1e-4, buffer 100,000, batch 256, gamma 0.99, tau 0.005, automatic entropy
 tuning, networks [256, 256]. One episode is 300 timesteps; each action is held for 4 physics steps
 at 240 Hz (5.0 s). The replay buffer is kept at stage transitions.
+
+## Baseline configurations A–D (thesis Table 4.1)
+
+`baseline_configs.py` trains SAC without the curriculum on each of the four reward
+configurations of Section 3.5.2, with a defined success rule at the final timestep:
+A visible; B visible and d < 0.35 m; C visible and alignment > 0.5; D all three.
+Each configuration uses the Stage 5 reward terms that it names and the +20 bonus when its
+own success rule is true, so configuration D is the Stage 5 task.
+207,000 timesteps (690 episodes) per configuration, then 200 evaluation episodes
+(deterministic actions, same target positions as `evaluate.py`).
+
+```
+bash run_baseline_configs.sh 1        # all four configurations at the same time, seed 1
+```
+
+Results: `baseline_configs_summary.csv`, `runs/baseline_cfg{A,B,C,D}_seed1/`, `evals/baseline_cfg{A,B,C,D}_seed1/`.
